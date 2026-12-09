@@ -18,7 +18,7 @@ lugares: aquí en GitHub, en el disco externo CLAUDE y en una carpeta de Drive p
 - `indice.json` — nombre, tamaño en bytes e ID de Drive de cada archivo.
 
 ## Estado del archivo (2026-12-08)
-- Rescatadas de la carpeta pública que sigue viva: **ediciones 65 a 449**.
+- Rescatadas de la carpeta pública que sigue viva: **ediciones 65 a 449** (397 archivos, incluidos el audio de la 449 y una portada).
 - **Faltan**: 303 y 400 (no están en la carpeta pública) y **450 y 451** (solo estaban en
   la carpeta que desapareció). Pendientes con Juan Castro.
 - Numeración anterior a la 65: pendiente de localizar.
