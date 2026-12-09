@@ -1,26 +1,18 @@
 {
- "generado": "2026-12-08 23:08",
+ "generado": "2026-12-08 23:41",
  "fuente": "carpeta pública de Drive «08) KGOSNI» (id 1s6-VwC7Jcv8ryqtfOzu4zyd4rDLpxYeD) + PDFs enviados por Juan Castro",
- "regla_variantes": "de cada número se conserva el PDF de mayor tamaño; las otras versiones quedan en variantes/ (nada se borra). Excepción: el 240 se quedó con la versión «corregido p. 5»",
- "total_numeros": 387,
- "total_bytes": 722433993,
+ "regla_variantes": "un solo PDF por número (el de mayor tamaño); las otras versiones quedan en variantes/, nada se borra. Excepción: el 240 usa la versión «corregido p. 5».",
+ "total_archivos": 387,
+ "total_bytes": 725028902,
  "ediciones": {
   "minimo": 65,
   "maximo": 451,
   "faltan": [
-   303,
-   450
+   303
   ]
  },
- "nota_numeros_tempranos": "no existe nada anterior al 65: ni en la carpeta que sobrevivió ni en la copia de la lista de la carpeta perdida (412 entradas, mínimo 65)",
+ "nota_numeros_tempranos": "no existe nada anterior al 65: ni en la carpeta que sobrevivió ni en las copias de la lista de la carpeta perdida",
  "numeros": [
-  {
-   "nombre": "Favoritos - Acceso directo.lnk",
-   "tamano": 367,
-   "id_drive": "1mkJwn-dPRSU6eZwDbkx5m4pX3qFJoolw",
-   "sha256": "4f2fc441e785edd0",
-   "modificado": "2017-08-15T03:37:29.000Z"
-  },
   {
    "nombre": "KGOSNI 100-BANCO DE MÉXICO BAJA EL TONO.pdf",
    "tamano": 1450050,
@@ -2472,6 +2464,13 @@
    "modificado": "2026-11-11T17:37:02.212Z"
   },
   {
+   "nombre": "KGOSNI 450-VACUNAS Y DEMOCIDIO.pdf",
+   "tamano": 2595276,
+   "id_drive": null,
+   "sha256": "2cd38e23d2efe94c",
+   "modificado": "2026-12-08"
+  },
+  {
    "nombre": "KGOSNI 451-BUSCADORAS.pdf",
    "tamano": 3165754,
    "id_drive": null,
@@ -2726,12 +2725,20 @@
  ],
  "variantes": [
   {
+   "nombre": "Favoritos - Acceso directo.lnk",
+   "tamano": 367,
+   "id_drive": "1mkJwn-dPRSU6eZwDbkx5m4pX3qFJoolw",
+   "sha256": "4f2fc441e785edd0",
+   "modificado": "2017-08-15T03:37:29.000Z",
+   "nota": "variante conservada, no publicada"
+  },
+  {
    "nombre": "KGOSNI 240-PAÍSES DE MIERDA.pdf",
    "tamano": 2173316,
    "id_drive": "1_3CAQ2pLpPQ4nRH8d-nej3vFGbPWCqMY",
    "sha256": "0eb30aafca306098",
    "modificado": "2018-01-30T17:19:34.000Z",
-   "nota": "variante no usada; se conserva por si acaso"
+   "nota": "variante conservada, no publicada"
   },
   {
    "nombre": "KGOSNI 250-EDUCACIÓN ZOMBI--.pdf",
@@ -2739,7 +2746,7 @@
    "id_drive": "1ybiJQI1QZIEokxbdOjoiyl4BOySXWtOY",
    "sha256": "c8013551b981a140",
    "modificado": "2018-07-01T02:50:53.000Z",
-   "nota": "variante no usada; se conserva por si acaso"
+   "nota": "variante conservada, no publicada"
   },
   {
    "nombre": "KGOSNI 251-MÁS REFRESCOS,MENOS CEREBRO.pdf",
@@ -2747,7 +2754,7 @@
    "id_drive": "1JhRGB_NWrzbUUDRoSU1v2tHKlbwg_7-W",
    "sha256": "9896076a7621d974",
    "modificado": "2018-07-16T19:42:53.000Z",
-   "nota": "variante no usada; se conserva por si acaso"
+   "nota": "variante conservada, no publicada"
   },
   {
    "nombre": "KGOSNI 253-TUMIN ZAPOTECO.pdf",
@@ -2755,7 +2762,7 @@
    "id_drive": "1FNeTxvCMSxKCs0sNuH1U0OF3JLyDCkDZ",
    "sha256": "8a9d34266fc6c160",
    "modificado": "2018-08-14T04:00:38.000Z",
-   "nota": "variante no usada; se conserva por si acaso"
+   "nota": "variante conservada, no publicada"
   },
   {
    "nombre": "KGOSNI 352-CONVERSATORIOS POR LA PAZ.pdf",
@@ -2763,7 +2770,7 @@
    "id_drive": "1xVx7yxVFrPhRxY_Wgr8thoR5nb4mTXKq",
    "sha256": "077d338c478a0a04",
    "modificado": "2022-10-13T01:10:53.000Z",
-   "nota": "variante no usada; se conserva por si acaso"
+   "nota": "variante conservada, no publicada"
   },
   {
    "nombre": "KGOSNI 360-ANARCHAPULCO.pdf",
@@ -2771,7 +2778,7 @@
    "id_drive": "136K8v299bLXFeuobIPuFUzzcFRGFyG2c",
    "sha256": "8454c669830f80cd",
    "modificado": "2023-02-14T05:48:27.000Z",
-   "nota": "variante no usada; se conserva por si acaso"
+   "nota": "variante conservada, no publicada"
   },
   {
    "nombre": "KGOSNI 391- EL REY DEL FRAUDE.pdf",
@@ -2779,7 +2786,7 @@
    "id_drive": "1u1RDC2a_7NTVAvyYvsoTt8Hj-STN8Inv",
    "sha256": "f0c098bbed7f4739",
    "modificado": "2024-06-11T18:22:07.000Z",
-   "nota": "variante no usada; se conserva por si acaso"
+   "nota": "variante conservada, no publicada"
   },
   {
    "nombre": "KGOSNI 402-PFIZER PAPERS-.pdf",
@@ -2787,7 +2794,7 @@
    "id_drive": "1bT8sO_YQ70AfKumYigRv6eh6PjWr5PzA",
    "sha256": "fa4fccbf0d4a0715",
    "modificado": "2024-11-25T05:40:18.000Z",
-   "nota": "variante no usada; se conserva por si acaso"
+   "nota": "variante conservada, no publicada"
   },
   {
    "nombre": "KGOSNI 409-GUERRA CONTRA LA HUMANIDAD-1.pdf",
@@ -2795,7 +2802,7 @@
    "id_drive": "1ayCa63t-6yBOXch-TRNXicUnJ2ZMuvXt",
    "sha256": "b070233c1763142b",
    "modificado": "2025-03-10T20:18:12.000Z",
-   "nota": "variante no usada; se conserva por si acaso"
+   "nota": "variante conservada, no publicada"
   },
   {
    "nombre": "KGOSNI 428-TERRORISMO DE ESTADO.pdf",
@@ -2803,7 +2810,7 @@
    "id_drive": "1f1dadYO3DJTbSVhqfBsArfZLeF8ki6uD",
    "sha256": "964b6b7935b35002",
    "modificado": "2025-12-24T01:13:55.000Z",
-   "nota": "variante no usada; se conserva por si acaso"
+   "nota": "variante conservada, no publicada"
   },
   {
    "nombre": "KGOSNI 430-TRUMP VS AMLO.pdf",
@@ -2811,7 +2818,7 @@
    "id_drive": "18qqK37PgF8n1FfRIZt5Aubk9C20mXrsD",
    "sha256": "97cb52b087a05a88",
    "modificado": "2026-01-24T16:18:12.120Z",
-   "nota": "variante no usada; se conserva por si acaso"
+   "nota": "variante conservada, no publicada"
   },
   {
    "nombre": "KGOSNI 441-Banxico.pdf",
@@ -2819,7 +2826,15 @@
    "id_drive": "15VPlAMLTD6rHN-xU3gNkIYxmD8GV8_ZG",
    "sha256": "fe9cb329ffb96454",
    "modificado": "2026-07-08T14:00:23.143Z",
-   "nota": "variante no usada; se conserva por si acaso"
+   "nota": "variante conservada, no publicada"
+  },
+  {
+   "nombre": "KGOSNI 449-INJERENCIA ISRAELI-1 (versión ligera, no usada).pdf",
+   "tamano": 1660965,
+   "id_drive": null,
+   "sha256": "07e240fd4ac4a592",
+   "modificado": "2026-12-08",
+   "nota": "variante conservada, no publicada"
   },
   {
    "nombre": "KGOSNI 449-INJERENCIA ISRAELÍ-1.pdf",
@@ -2827,7 +2842,7 @@
    "id_drive": null,
    "sha256": "07e240fd4ac4a592",
    "modificado": "2026-12-08",
-   "nota": "variante no usada; se conserva por si acaso"
+   "nota": "variante conservada, no publicada"
   },
   {
    "nombre": "KGOSNI 449-INJERENCIA ISRAELÍ (enviado por Juan 2026-12-08).pdf",
@@ -2835,7 +2850,7 @@
    "id_drive": null,
    "sha256": "07e240fd4ac4a592",
    "modificado": "2026-12-08",
-   "nota": "variante no usada; se conserva por si acaso"
+   "nota": "variante conservada, no publicada"
   }
  ]
 }

@@ -1,32 +1,30 @@
-# Revista Kgosni — espejo del archivo
+# Revista Kgosni — archivo digital (números 65 a 451)
 
-Espejo del archivo digital de la revista **Kgosni** (Túmin), tomado de la carpeta pública
-de Google Drive «08) KGOSNI» el **2026-12-08**.
+Archivo de la revista **Kgosni**, publicación del movimiento de la **moneda autónoma Túmin**
+(nacido en Espinal, Veracruz; esta colección la reúne la región **Túmin Tenoxca**, CDMX y Edomex).
 
-## Por qué existe este espejo
-La carpeta principal del archivo en Drive (`1lgbhoYKeOnbFdj-gpWPp1Jv_JEQTDjtw`) **dejó de
-existir** el 2026-12-08: los enlaces de descarga de `monedatum.in` y `tumintenoxca.org`
-empezaron a fallar. Este repositorio guarda copia de lo que se pudo rescatar, en tres
-lugares: aquí en GitHub, en el disco externo CLAUDE y en una carpeta de Drive propia.
+## Por qué está aquí
+La carpeta principal de Google Drive donde vivía el archivo **desapareció** el 8 de diciembre de
+2026 y con ella se cayeron los enlaces de descarga de `monedatum.in` y `tumintenoxca.org`.
+De la carpeta pública que sobrevivió («08) KGOSNI») se rescataron los números **65 a 449**, y se
+completaron el 400, el 449 y el 451 con archivos que envió Juan Castro.
 
-## Contenido
-- `kgosni-449.jpg`, `kgosni-450.jpg`, `kgosni-451.jpg` — portadas. **Se quedan en la raíz
-  porque los correos ya enviados apuntan a su URL actual**
-  (`https://raw.githubusercontent.com/kgosni/Revista-Kgosni/main/kgosni-NNN.jpg`).
-  Las portadas de números nuevos se suben a la raíz con ese mismo nombre.
-- `numeros/` — PDF de cada edición.
-- `indice.json` — nombre, tamaño en bytes e ID de Drive de cada archivo.
+## Estado
+- **387 números**, del 65 al 451, un solo PDF por número.
+- **Faltan:** 303 y 450.
+- No existe nada anterior al número 65: no está en Drive ni en las copias de la carpeta perdida.
+- Versiones alternas de 14 números se conservan aparte, sin publicarse aquí.
 
-## Estado del archivo (2026-12-08)
-- Rescatadas de la carpeta pública que sigue viva: **ediciones 65 a 449** (397 archivos, incluidos el audio de la 449 y una portada).
-- **Faltan**: 303 y 400 (no están en la carpeta pública) y **450 y 451** (solo estaban en
-  la carpeta que desapareció). Pendientes con Juan Castro.
-- Numeración anterior a la 65: pendiente de localizar.
+## Otras copias del mismo archivo
+- GitHub: `github.com/kgosni/Revista-Kgosni` (carpeta `numeros/`)
+- Disco externo CLAUDE (Mac mini): `/Volumes/CLAUDE/respaldos_web/kgosni/numeros`
+- Cinta de trabajo en la MacBook: `~/kgosni-bajada/numeros`
 
-## Cómo se actualiza
-1. `kgosni-bajar-servidor` baja lo que falte desde la carpeta pública de Drive.
-2. `kgosni-verifica` comprueba que cada archivo pese lo mismo que en Drive.
-3. `kgosni-a-claude` copia al disco CLAUDE y verifica SHA-256.
-4. Se empuja este repo (`git@github-kgosni:kgosni/Revista-Kgosni.git`).
+Cada archivo se verificó con SHA-256 contra la copia local; el tamaño coincide con el que
+reporta la API de Google Drive.
 
-Los scripts viven en `~/IA/herramientas/` de la MacBook de Tlapianitzin.
+## Derechos
+© Revista Kgosni / Túmin. Se permite su difusión sin fines de lucro.
+
+_Fuente de la colección: carpeta pública de Drive `1s6-VwC7Jcv8ryqtfOzu4zyd4rDLpxYeD`.
+Última actualización del inventario: 2026-12-08._
