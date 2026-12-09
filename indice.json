@@ -1,2414 +1,2841 @@
 {
- "generado": "2026-12-08 23:00",
- "fuente": "carpeta pública de Drive «08) KGOSNI» id 1s6-VwC7Jcv8ryqtfOzu4zyd4rDLpxYeD + archivos enviados por Juan Castro",
- "total_archivos": 399,
- "total_bytes": 745918091,
+ "generado": "2026-12-08 23:08",
+ "fuente": "carpeta pública de Drive «08) KGOSNI» (id 1s6-VwC7Jcv8ryqtfOzu4zyd4rDLpxYeD) + PDFs enviados por Juan Castro",
+ "regla_variantes": "de cada número se conserva el PDF de mayor tamaño; las otras versiones quedan en variantes/ (nada se borra). Excepción: el 240 se quedó con la versión «corregido p. 5»",
+ "total_numeros": 387,
+ "total_bytes": 722433993,
  "ediciones": {
   "minimo": 65,
-  "maximo": 449
+  "maximo": 451,
+  "faltan": [
+   303,
+   450
+  ]
  },
- "faltan": [
-  "303",
-  "450",
-  "451"
- ],
- "nota_449": "del 449 hay dos versiones: la de Drive (1,748,759 B) y la que mandó Juan (1,660,965 B); se conservan las dos",
- "archivos": [
+ "nota_numeros_tempranos": "no existe nada anterior al 65: ni en la carpeta que sobrevivió ni en la copia de la lista de la carpeta perdida (412 entradas, mínimo 65)",
+ "numeros": [
   {
    "nombre": "Favoritos - Acceso directo.lnk",
    "tamano": 367,
    "id_drive": "1mkJwn-dPRSU6eZwDbkx5m4pX3qFJoolw",
+   "sha256": "4f2fc441e785edd0",
    "modificado": "2017-08-15T03:37:29.000Z"
   },
   {
    "nombre": "KGOSNI 100-BANCO DE MÉXICO BAJA EL TONO.pdf",
    "tamano": 1450050,
    "id_drive": "1nA90B051ClQnSE0iiaQPzm4vXyVRyj_i",
+   "sha256": "c34eef8551d09ad0",
    "modificado": "2014-12-03T03:54:16.000Z"
   },
   {
    "nombre": "KGOSNI 101-MÁS DESASTRES DE PEMEX EN PAPANTLA.pdf",
    "tamano": 1422752,
    "id_drive": "1RYrksoGJavFKkyLllScM8KSIH8tJGf5G",
+   "sha256": "2b3cddb6dc6f29ce",
    "modificado": "2014-12-03T03:54:34.000Z"
   },
   {
    "nombre": "KGOSNI 102-REGINA, CRIMEN DE ESTADO.pdf",
    "tamano": 1196840,
    "id_drive": "1FEtwmf4ilwqCP93n0gYD1vKb65tyIua0",
+   "sha256": "6b3e479174531eab",
    "modificado": "2014-12-03T03:54:52.000Z"
   },
   {
    "nombre": "KGOSNI 103-IMPUNE CRIMEN DE ATENCO.pdf",
    "tamano": 1804867,
    "id_drive": "1eMrlREGj6aE_kaa9dm-71iZUztvnrbfL",
+   "sha256": "f426d2a070c8789f",
    "modificado": "2014-12-03T03:55:14.000Z"
   },
   {
    "nombre": "KGOSNI 104-DESALOJO EN EL ALTEPETL.pdf",
    "tamano": 1661279,
    "id_drive": "1RjLk9pWZ80NH-BdXuorVwAvoPVrxnZjF",
+   "sha256": "7267d01567f24f4b",
    "modificado": "2014-12-03T03:55:40.000Z"
   },
   {
    "nombre": "KGOSNI 105-VA GANANDO EL SISTEMA PERVERSO.pdf",
    "tamano": 1500176,
    "id_drive": "1h3fm_OenOcnCTJH9BPTtZr9g9Y-6TszQ",
+   "sha256": "309241d95ab3640c",
    "modificado": "2014-12-03T03:56:02.000Z"
   },
   {
    "nombre": "KGOSNI 106-OTRO VOTO INÚTIL.pdf",
    "tamano": 1311012,
    "id_drive": "1cHD3-qHNyzSxiYRphgaOLMIKHdubYXkJ",
+   "sha256": "eaf39e3c4ae97c5c",
    "modificado": "2014-12-03T03:56:18.000Z"
   },
   {
    "nombre": "KGOSNI 107-EL HORNO ESTÁ PARA BOLLOS.pdf",
    "tamano": 1529000,
    "id_drive": "18gp_ycpImaPZJDqUvn5NE07j6e7KuYwg",
+   "sha256": "81b691481ee97f18",
    "modificado": "2014-12-03T03:56:40.000Z"
   },
   {
    "nombre": "KGOSNI 108-ENTRE TODOS PODEMOS.pdf",
    "tamano": 949196,
    "id_drive": "1dqikWJobS8l7MSO9BipI7N0GMxCOTVwD",
+   "sha256": "65917d9b83bcccec",
    "modificado": "2014-12-03T03:56:54.000Z"
   },
   {
    "nombre": "KGOSNI 109-A REPENSAR EL PAÍS.pdf",
    "tamano": 694803,
    "id_drive": "1RioEAKdALxvsP2BbxM4qHKgB-H5lpcHR",
+   "sha256": "3f22a25274789144",
    "modificado": "2014-12-03T03:57:04.000Z"
   },
   {
    "nombre": "KGOSNI 110-CALDERÓN, LACAYO DE EU.pdf",
    "tamano": 728507,
    "id_drive": "1kKxGLC-G6vEIGY26yCzAzupDGaVvaLHQ",
+   "sha256": "365de511be24baff",
    "modificado": "2014-12-03T03:57:14.000Z"
   },
   {
    "nombre": "KGOSNI 111-MÁS ATAQUES A ZAPATISTAS.pdf",
    "tamano": 749078,
    "id_drive": "1sIVyjs9j2xmxliV3CxLIrBofCKBvQjIo",
+   "sha256": "6ce768ae060cdee4",
    "modificado": "2014-12-03T03:57:26.000Z"
   },
   {
    "nombre": "KGOSNI 112-EL PODER DE LA FRAGILIDAD.pdf",
    "tamano": 1312166,
    "id_drive": "1X6A34AW0pFOc1KNwVlrsG56XCyfrSGkk",
+   "sha256": "eb4261e69280fe78",
    "modificado": "2014-12-03T03:57:44.000Z"
   },
   {
    "nombre": "KGOSNI 113-UN ENGAÑO, VACUNA DEL PAPILOMA.pdf",
    "tamano": 1554040,
    "id_drive": "1d6fhOqpyfmWihwVlov7sSR7Aoz3PFbE2",
+   "sha256": "fc0373a49602db60",
    "modificado": "2014-12-03T03:58:06.000Z"
   },
   {
    "nombre": "KGOSNI 114-A CAMBIAR EL MUNDO CON EL TENEDOR.pdf",
    "tamano": 836424,
    "id_drive": "14dtu6QKDcrf8gC1Hq_KXXEQz98nHyjXB",
+   "sha256": "ec649957ca4cdb12",
    "modificado": "2014-12-03T03:58:16.000Z"
   },
   {
    "nombre": "KGOSNI 115-NO SON SUICIDIOS.pdf",
    "tamano": 1787610,
    "id_drive": "1L6cTSmfBbI3twKTedTbDr4e_rnXv9DLZ",
+   "sha256": "4c6cf83713d2dae8",
    "modificado": "2014-12-03T03:58:38.000Z"
   },
   {
    "nombre": "KGOSNI 116-DECRECIMIENTO O BARBARIE.pdf",
    "tamano": 1427969,
    "id_drive": "1I47GtI8tIgxZStkkwH1igA2mqw7WxaA9",
+   "sha256": "6c5fc515927432cd",
    "modificado": "2014-12-03T03:58:56.000Z"
   },
   {
    "nombre": "KGOSNI 117-AÚN FALTAN 14.pdf",
    "tamano": 1462785,
    "id_drive": "1O-7ooJRctFz8_saCL2KcyCtd28pmLbz_",
+   "sha256": "b84cf719b66463d4",
    "modificado": "2014-12-03T03:59:14.000Z"
   },
   {
    "nombre": "KGOSNI 118-AUMENTA LA FUERZA ZAPATISTA.pdf",
    "tamano": 1751244,
    "id_drive": "1h6Ws3JKU6oZb9CQpwvj4g7WPsj0GeoFP",
+   "sha256": "6ad407613b28d721",
    "modificado": "2014-12-03T03:59:34.000Z"
   },
   {
    "nombre": "KGOSNI 119-CRAC SE DESLINDA.pdf",
    "tamano": 1429760,
    "id_drive": "1p0OxkczVtBgYO7D06_ljiBaBJDBW-RGv",
+   "sha256": "2965e1786c2eaa90",
    "modificado": "2014-12-03T03:59:52.000Z"
   },
   {
    "nombre": "KGOSNI 120-OLINTLA RESISTE.pdf",
    "tamano": 1704030,
    "id_drive": "1Mp0S9wgmqsVpDj360A8sfwPk1Yiqt59r",
+   "sha256": "30031f4981a770b7",
    "modificado": "2014-12-03T04:00:12.000Z"
   },
   {
    "nombre": "KGOSNI 121-RETIRAN MÁQUINA EN OLINTLA.pdf",
    "tamano": 1604686,
    "id_drive": "1aY1sr7XYroiCt6_QyxPG4ynC-l79SEI5",
+   "sha256": "f29d0e9bdd7e8d09",
    "modificado": "2014-12-03T04:00:32.000Z"
   },
   {
    "nombre": "KGOSNI 122-GRUPO MÉXICO.pdf",
    "tamano": 1715201,
    "id_drive": "1yOwe8-V5G2MkyitiCE1QoPicBS-qOJ5U",
+   "sha256": "bfa7641497042439",
    "modificado": "2014-12-03T04:00:56.000Z"
   },
   {
    "nombre": "KGOSNI 123-NUEVO PAPA CUESTIONADO.pdf",
    "tamano": 1229867,
    "id_drive": "1XP46xKQKl4PAmpcdT7-Qrjq3nbumZxAc",
+   "sha256": "c83606d841fc73b4",
    "modificado": "2014-12-03T04:01:10.000Z"
   },
   {
    "nombre": "KGOSNI 124-PRESAS Y MINAS NO PASARÁN.pdf",
    "tamano": 1874936,
    "id_drive": "1Cp__qggZFlD9ikqa1as-kvfzDZYWOkCu",
+   "sha256": "db8875128f4272ff",
    "modificado": "2014-12-03T04:01:32.000Z"
   },
   {
    "nombre": "KGOSNI 125-NADIE SUPERA LA POBREZA SOLO.pdf",
    "tamano": 1435077,
    "id_drive": "1WHDdQ4dPNlHV44U1d5NhMjonzs1S29WJ",
+   "sha256": "6cdb74cfb7898a8a",
    "modificado": "2014-12-03T04:01:50.000Z"
   },
   {
    "nombre": "KGOSNI 126-RECHAZAN.pdf",
    "tamano": 1660189,
    "id_drive": "1cED4W7ERyGgNPxGOfzYS5rj-AjVs2sDW",
+   "sha256": "28b3f94a2504ab27",
    "modificado": "2014-12-03T04:02:12.000Z"
   },
   {
    "nombre": "KGOSNI 127-HAGAMOS MUCHAS MONEDAS.pdf",
    "tamano": 1180626,
    "id_drive": "1-iZgHOEHtKkIjek_e4GSoD06ofumLOHM",
+   "sha256": "d54f2f1597c5e6b5",
    "modificado": "2014-12-03T04:02:26.000Z"
   },
   {
    "nombre": "KGOSNI 128-ITACATE, NUEVA MONEDA.pdf",
    "tamano": 1091158,
    "id_drive": "15T0OArOuLZXLd5axkezR-cTFpeOLc3aB",
+   "sha256": "942067706e973907",
    "modificado": "2014-12-03T04:02:38.000Z"
   },
   {
    "nombre": "KGOSNI 129-BONIATO.pdf",
    "tamano": 1218259,
    "id_drive": "1923w4yJAgZFNWocsiKhsrK1CZzKSEWzN",
+   "sha256": "dd40a1ff20c809e5",
    "modificado": "2014-12-03T04:02:54.000Z"
   },
   {
    "nombre": "KGOSNI 130-EL AGUA SE DEFIENDE CON LA VIDA.pdf",
    "tamano": 1174961,
    "id_drive": "1cis70XOVx4_1kjXqEELXbkcP3R-sMCzZ",
+   "sha256": "3f3e0c7218424841",
    "modificado": "2014-12-03T04:03:08.000Z"
   },
   {
    "nombre": "KGOSNI 131-COCACOLA SE ACABA EL AGUA.pdf",
    "tamano": 1183917,
    "id_drive": "1zRCHzZxKbp_LRbhX69dd7c-DP7KCYHj3",
+   "sha256": "141c27ee07b7f424",
    "modificado": "2014-12-03T04:03:22.000Z"
   },
   {
    "nombre": "KGOSNI 132-LA RESISTENCIA NO BASTA.pdf",
    "tamano": 1269617,
    "id_drive": "1KyRjDi1ISCoJR7Etu1ej4ryGEsyQlG3O",
+   "sha256": "aad78abdb7aa7f91",
    "modificado": "2014-12-03T04:03:38.000Z"
   },
   {
    "nombre": "KGOSNI 133-MEZQUITE REBELDE.pdf",
    "tamano": 1366733,
    "id_drive": "1XKKcC0kHnQHWqQ2aM8oep8buWOFaUKNs",
+   "sha256": "0de83465f4d10918",
    "modificado": "2014-12-03T04:03:54.000Z"
   },
   {
    "nombre": "KGOSNI 134-MÉXICO, UNA BOMBA DE TIEMPO.pdf",
    "tamano": 1831339,
    "id_drive": "15kMLx_vHcIg6LV9wxV8cgMkP0wXujx-E",
+   "sha256": "eecd3915017d2655",
    "modificado": "2014-12-03T04:04:20.000Z"
   },
   {
    "nombre": "KGOSNI 135-EL PAÍS CONSPIRA.pdf",
    "tamano": 2140279,
    "id_drive": "1chqBsq1cGyFlj8L6YVTyxO7oF9GVvLxS",
+   "sha256": "3da6ca78a497e425",
    "modificado": "2014-12-03T04:04:44.000Z"
   },
   {
    "nombre": "KGOSNI 136-MARCHAN PADRES DE FAMILIA.pdf",
    "tamano": 1575626,
    "id_drive": "1mfZzPqGoLoX5uYtEgVU5nrcnQZzd8PiA",
+   "sha256": "8e34427e8bc64bfe",
    "modificado": "2014-12-03T04:05:08.000Z"
   },
   {
    "nombre": "KGOSNI 137-NO HAY PERMISOS EN OLINTLA.pdf",
    "tamano": 1495736,
    "id_drive": "1-oMa7IWrTIh7pTYUaKbw4QdZo1ZxOQ8C",
+   "sha256": "6c724450f8b78d3b",
    "modificado": "2014-12-03T04:05:26.000Z"
   },
   {
    "nombre": "KGOSNI 138-AMASIJO DE PODERES.pdf",
    "tamano": 1557102,
    "id_drive": "1P_x89-EQ4VkYnp-TC2PSIMVgLbqWhIZv",
+   "sha256": "c8c47997adad72b5",
    "modificado": "2014-12-03T04:05:46.000Z"
   },
   {
    "nombre": "KGOSNI 139- NO LO DIGIEREN.pdf",
    "tamano": 1427651,
    "id_drive": "14em1334zAxgJ_3A_7637wVenyed2lLMM",
+   "sha256": "b709318557ab2947",
    "modificado": "2014-12-03T04:06:04.000Z"
   },
   {
    "nombre": "KGOSNI 140-ESA ECONOMÍA MATA.pdf",
    "tamano": 1705822,
    "id_drive": "1osVwUzQYlLyEk4Oype5G1iq5tp0QjWUs",
+   "sha256": "601fd30bf4b2fa00",
    "modificado": "2014-12-03T04:06:26.000Z"
   },
   {
    "nombre": "KGOSNI 141-CUACUILA EXPULSA A GASOMEX.pdf",
    "tamano": 1196119,
    "id_drive": "1A7-IAZelUzcuKzwzZh2ogmuYsNMBqdCB",
+   "sha256": "18caa90f46084b45",
    "modificado": "2014-12-03T04:06:40.000Z"
   },
   {
    "nombre": "KGOSNI 142-TOMAN PALACIOS EN VERACRUZ.pdf",
    "tamano": 1343888,
    "id_drive": "1l8GZPLmF93CiNONORi5942VPZS_NxWKt",
+   "sha256": "4bb8118f2dec1efb",
    "modificado": "2014-12-03T04:06:56.000Z"
   },
   {
    "nombre": "KGOSNI 143-EJÉRCITO RAFAGUEA AL PUEBLO.pdf",
    "tamano": 1481414,
    "id_drive": "1J1sVLYp7GJb9SO60sZ012IfOGj91NyQ0",
+   "sha256": "4ee923c2d00214ae",
    "modificado": "2014-12-03T04:07:14.000Z"
   },
   {
    "nombre": "KGOSNI 144-PAÍS DE AUTODEFENSA.pdf",
    "tamano": 1537799,
    "id_drive": "1GZ_OyH4BJLw0YEXrM9YdY4sxPfNa6yz7",
+   "sha256": "a2aac535d88047ae",
    "modificado": "2014-12-03T04:07:30.000Z"
   },
   {
    "nombre": "KGOSNI 145-CULTURA COMUNITARIA.pdf",
    "tamano": 1473380,
    "id_drive": "1sbizTgxdwzpQDXcRKoGLccUUNqdjuJWv",
+   "sha256": "ce6bec72a8129313",
    "modificado": "2014-12-03T04:07:48.000Z"
   },
   {
    "nombre": "KGOSNI 146-CHAPO FINANCIÓ A PEÑA.pdf",
    "tamano": 1385423,
    "id_drive": "1YeXhouQE5k0W2HAA4yunkLgiwgnKyJDF",
+   "sha256": "8a6fe75be1ce4b31",
    "modificado": "2014-12-03T04:08:04.000Z"
   },
   {
    "nombre": "KGOSNI 147-MIRELES.pdf",
    "tamano": 1216201,
    "id_drive": "1Ggi6gYu4pPQ3NkpXf3N_YDiUGoXy4Xk3",
+   "sha256": "7500bd828f99c3e8",
    "modificado": "2014-12-03T04:08:18.000Z"
   },
   {
    "nombre": "KGOSNI 148-AYUNTAMIENTO ACEPTA TÚMIN.pdf",
    "tamano": 1516110,
    "id_drive": "1D7gVN7eTHeNw99Be3UTvL6KXunscIrV1",
+   "sha256": "4d4f6c91a7e1c435",
    "modificado": "2014-12-03T04:08:36.000Z"
   },
   {
    "nombre": "KGOSNI 149-INTERNET EN PELIGRO.pdf",
    "tamano": 1503625,
    "id_drive": "1weWjb0O5XzOGxsDVldNbFi7rHk7J8qZZ",
+   "sha256": "c7f6c7d3317135c6",
    "modificado": "2014-12-03T04:08:52.000Z"
   },
   {
    "nombre": "KGOSNI 150-CRIMINALIZAN INTERNET.pdf",
    "tamano": 1484629,
    "id_drive": "18kWl3IEnCNqbVbvJ6ZJ4yFol80G7Y6VI",
+   "sha256": "32f12e9a9dd26953",
    "modificado": "2014-12-03T04:09:12.000Z"
   },
   {
    "nombre": "KGOSNI 151-TRAICIÓN DE PAPÁ PITUFO.pdf",
    "tamano": 2001269,
    "id_drive": "1AaJue7342uxJVv5CERxe-KdvU-JnFk6I",
+   "sha256": "8eae9d4a1ed58bbe",
    "modificado": "2014-12-03T04:09:34.000Z"
   },
   {
    "nombre": "KGOSNI 152-TODOS SOMOS AUTODEFENSA.pdf",
    "tamano": 1516187,
    "id_drive": "1u8LNFO-9Gm1NqykSwck26Y1Z5d8fzM8c",
+   "sha256": "20a0c23e4d21e16f",
    "modificado": "2014-12-03T04:09:52.000Z"
   },
   {
    "nombre": "KGOSNI 153-ENTREGAN LA RIQUEZA NACIONAL.pdf",
    "tamano": 1618855,
    "id_drive": "1EaqJpMt_nzwkTLitxwN96Q-kzwkEHrdf",
+   "sha256": "e7da1f81be47621f",
    "modificado": "2014-12-03T04:10:10.000Z"
   },
   {
    "nombre": "KGOSNI 154-LEY DE HERODES.pdf",
    "tamano": 1701044,
    "id_drive": "1Q-7Y3Jb703a-qLFximr0oOjIiQO9m5Px",
+   "sha256": "b20d9c321c3257e6",
    "modificado": "2014-12-03T04:10:32.000Z"
   },
   {
    "nombre": "KGOSNI 155-DESPOJO DE TIERRAS.pdf",
    "tamano": 1664529,
    "id_drive": "1nZaDhT4y0pHIC3wwKnLAiyGaGZyaE2SS",
+   "sha256": "9c250f7ee877cac2",
    "modificado": "2014-12-03T04:10:50.000Z"
   },
   {
    "nombre": "KGOSNI 156-CNI PODRÍA FRENAR REFORMAS.pdf",
    "tamano": 1643447,
    "id_drive": "15wGcgc0FDzcXy04pDHKoaxOEwuZw3xZo",
+   "sha256": "2a29c138a953d4d3",
    "modificado": "2014-12-03T04:11:10.000Z"
   },
   {
    "nombre": "KGOSNI 157-TRAIDORES A LA PATRIA.pdf",
    "tamano": 1612414,
    "id_drive": "1kSF_wGRT5BzoHabB-bpTX6HYBHvne2gX",
+   "sha256": "84b16bace2dfd95e",
    "modificado": "2014-12-03T04:11:28.000Z"
   },
   {
    "nombre": "KGOSNI 158-EN OLINTLA NO PASARÁN-.pdf",
    "tamano": 1655357,
    "id_drive": "1uDj4CmXrMknk0OOfi6j2yLP24h60IQWd",
+   "sha256": "b0185749667981ac",
    "modificado": "2014-12-03T04:11:48.000Z"
   },
   {
    "nombre": "KGOSNI 159-OTRO MÉXICO SE ORGANIZA.pdf",
    "tamano": 1739807,
    "id_drive": "1asmYhGoKacHjPyw4PwKbSB4k81qlScGe",
+   "sha256": "3b35d86ea2098daf",
    "modificado": "2014-12-03T04:12:08.000Z"
   },
   {
    "nombre": "KGOSNI 160-EJÉRCITO FUSILA A MEXICANOS.pdf",
    "tamano": 1703945,
    "id_drive": "1oWpnD_hw0M9hGSNBONAIl8V8li6_zS3q",
+   "sha256": "ce04a3a2c42403b3",
    "modificado": "2014-12-03T04:12:28.000Z"
   },
   {
    "nombre": "KGOSNI 161-TALLERES CONSTITUYENTES.pdf",
    "tamano": 1712225,
    "id_drive": "16D0NNuXHG7BdjHS64-yWOp5hqSNpSk62",
+   "sha256": "c2966e54338689a4",
    "modificado": "2014-12-03T04:12:48.000Z"
   },
   {
    "nombre": "KGOSNI 162-LA POLICÍA LOS QUEMÓ VIVOS.pdf",
    "tamano": 1539288,
    "id_drive": "1yV2c_-7r5kiLdT-_k3WpXMx5f8fAnCKz",
+   "sha256": "1efbb28982d75a32",
    "modificado": "2014-12-03T04:13:06.000Z"
   },
   {
    "nombre": "KGOSNI 163-YA ME CANSÉ.pdf",
    "tamano": 1420025,
    "id_drive": "1zQx1M4t9AQG6tlbacqWq8Tof2U3NSFoC",
+   "sha256": "b7593104552bb729",
    "modificado": "2014-12-03T04:13:24.000Z"
   },
   {
    "nombre": "KGOSNI 164-DUELO DE GIGANTES.pdf",
    "tamano": 1298950,
    "id_drive": "1j1NsUN4qMGVy9tGIBF0LPVo_n9XDNxdf",
+   "sha256": "79e3400b31a111ad",
    "modificado": "2014-12-03T04:13:40.000Z"
   },
   {
    "nombre": "KGOSNI 165-INNSBRUCK, ¿UNA VACILADA.pdf",
    "tamano": 1698060,
    "id_drive": "1nBfqO8u7OxOte053ekZJOgsR54U6Qhps",
+   "sha256": "40137399a5eb8a3b",
    "modificado": "2016-09-27T13:39:08.000Z"
   },
   {
    "nombre": "KGOSNI 166-CONSTITUYENTE CIUDADANA.pdf",
    "tamano": 1570585,
    "id_drive": "1CIDBQfeQ_JPwohfYOqaQVLc7BFAlPXI-",
+   "sha256": "f2ebe166c6581d8a",
    "modificado": "2014-12-28T22:17:04.000Z"
   },
   {
    "nombre": "KGOSNI 167-REFUNDACIÓN NACIONAL.pdf",
    "tamano": 1299357,
    "id_drive": "1LD2Fa85JTLwcvKLEWKnWLBVYlkDLCzur",
+   "sha256": "430f7fb247293071",
    "modificado": "2015-01-09T17:54:34.000Z"
   },
   {
    "nombre": "KGOSNI 168-DERECHO AL TERRITORIO.pdf",
    "tamano": 1724111,
    "id_drive": "1T_wVn1EKbvCncB7X7V2nSd2ThupJW-lF",
+   "sha256": "c9216664ac950a3d",
    "modificado": "2015-01-25T02:42:48.000Z"
   },
   {
    "nombre": "KGOSNI 169-EL PUEBLO PUEDE.pdf",
    "tamano": 2685718,
    "id_drive": "1swEmPcUjdVLoxt4nH5ZDIZD0Aos7w0aE",
+   "sha256": "fd6d28ebe9470aab",
    "modificado": "2015-02-11T15:42:04.000Z"
   },
   {
    "nombre": "KGOSNI 170-DESAPARECE UNO CADA 2 HORAS.pdf",
    "tamano": 1965773,
    "id_drive": "1y37OfrLxvoBzyos5x86pX3pyjFK66jh3",
+   "sha256": "3aa3feeb3bb0797a",
    "modificado": "2015-03-02T19:51:38.000Z"
   },
   {
    "nombre": "KGOSNI 171-PODRÁN LLEVARSE UN LAGO.pdf",
    "tamano": 1504612,
    "id_drive": "1cHzCgTVQL3xErLc3RpWoXkZNp8Q2CYcc",
+   "sha256": "0ea333d0580199b5",
    "modificado": "2015-03-16T17:47:50.000Z"
   },
   {
    "nombre": "KGOSNI 172-ABOLIR EL INTERÉS.pdf",
    "tamano": 1646316,
    "id_drive": "16oZb6JIIsi5-Fto4RhZWAh2wWASUnY2q",
+   "sha256": "4d7a174faefc9841",
    "modificado": "2015-03-30T17:51:10.000Z"
   },
   {
    "nombre": "KGOSNI 173-UIET SE VINCULA AL TÚMIN.pdf",
    "tamano": 1767390,
    "id_drive": "1dDr6K9I429QMv6JJhpyqNeDt02HVPxBt",
+   "sha256": "9e1a66001046e4f1",
    "modificado": "2015-04-15T18:08:37.000Z"
   },
   {
    "nombre": "KGOSNI 174-DESDE ABAJO.pdf",
    "tamano": 1493644,
    "id_drive": "1Iw8hyv3Q-2kU4qYy1agPrfUlBJ2EkeHx",
+   "sha256": "d149ccd7a0b3d514",
    "modificado": "2015-05-05T14:46:41.000Z"
   },
   {
    "nombre": "KGOSNI 175-NUEVO PLAN DE AYALA.pdf",
    "tamano": 1510881,
    "id_drive": "1BTvFYSGG3OE7K8kPHLJGCHTXVC56KLGI",
+   "sha256": "bf6b163144a78af0",
    "modificado": "2015-05-21T17:11:09.000Z"
   },
   {
    "nombre": "KGOSNI 176- CASTIGARÁN A PARTIDOS.pdf",
    "tamano": 1418543,
    "id_drive": "1ceVKoheCv77nEYx9Be2Zo9KZAzl7jyg2",
+   "sha256": "796d5282ff4b9ded",
    "modificado": "2015-06-04T00:16:32.000Z"
   },
   {
    "nombre": "KGOSNI 177-TRUMP DENIGRA A MIGRANTES.pdf",
    "tamano": 1467407,
    "id_drive": "1hdVJbHRB58OepVzmSa5thbkHpgw97z5e",
+   "sha256": "fb3e6cd7701a2b25",
    "modificado": "2015-06-17T00:14:32.000Z"
   },
   {
    "nombre": "KGOSNI 178-TREMENDA ENCÍCLICA.pdf",
    "tamano": 1820974,
    "id_drive": "1_sR88DFGznGbq2ZxII2ba1MciwIYkVk6",
+   "sha256": "323a4f37352ac149",
    "modificado": "2015-07-01T04:12:19.000Z"
   },
   {
    "nombre": "KGOSNI 179-TSIPRAS TRAICIONA A SU PUEBLO.pdf",
    "tamano": 1458032,
    "id_drive": "1xlVhFGAFKqOgcMaMOB7ojoG_88nhOVtv",
+   "sha256": "f9d1d94d2c6f47ff",
    "modificado": "2015-07-14T05:15:30.000Z"
   },
   {
    "nombre": "KGOSNI 180-EJÉRCITO ABRE FUEGO.pdf",
    "tamano": 1881423,
    "id_drive": "1kmIdGhtYpH2M2laNglpfT9BP4Thbq-Ru",
+   "sha256": "aee1d94d2adc9ea3",
    "modificado": "2015-07-30T02:34:59.000Z"
   },
   {
    "nombre": "KGOSNI 181-OTRO MUNICIPIO AL TÚMIN.pdf",
    "tamano": 1971446,
    "id_drive": "1tfW_McJLg7ZyTF4vLa8H8YYWVO65PHyR",
+   "sha256": "6396691cdb00a8f1",
    "modificado": "2015-08-15T18:02:59.000Z"
   },
   {
    "nombre": "KGOSNI 182-TANHUATO.pdf",
    "tamano": 1854188,
    "id_drive": "10Prp45aOnPTaNRMHald9drdQYRogYOYk",
+   "sha256": "f516acf8a265157d",
    "modificado": "2015-08-30T22:03:16.000Z"
   },
   {
    "nombre": "KGOSNI 183-ES PARA YA.pdf",
    "tamano": 1390030,
    "id_drive": "1By22hRi4s8T0gaLs1McyJIFOI7qDs8Ad",
+   "sha256": "0d7b6db0e65153d0",
    "modificado": "2015-09-16T04:18:42.000Z"
   },
   {
    "nombre": "KGOSNI 184-PODER AL MUNICIPIO.pdf",
    "tamano": 1805204,
    "id_drive": "1t0m7C0-N-q1YEknVAcnruNvm0zNu0UaW",
+   "sha256": "1e005089a0d2faa2",
    "modificado": "2015-09-30T22:17:22.000Z"
   },
   {
    "nombre": "KGOSNI 185-SEP PARA LOS BANCOS.pdf",
    "tamano": 1978837,
    "id_drive": "1ojSemCZGQ5gQZtcV2FJFXY_VKh-B41ki",
+   "sha256": "7b5aa609dfd74e54",
    "modificado": "2015-10-14T03:46:36.000Z"
   },
   {
    "nombre": "KGOSNI 186-PATENTE CHICUNGUNYA.pdf",
    "tamano": 1680752,
    "id_drive": "136pe4TGFcKdCDPuwwbrz0kIp6AhVoQDN",
+   "sha256": "50715ca9f8490da9",
    "modificado": "2015-10-31T06:26:30.000Z"
   },
   {
    "nombre": "KGOSNI 187-TÚMIN RECIBE A CRAC.pdf",
    "tamano": 1904683,
    "id_drive": "1cmjS8Fm9iXrnw-8VGTyDsq2K6du3MCs0",
+   "sha256": "33afaec859409748",
    "modificado": "2015-11-17T02:46:52.000Z"
   },
   {
    "nombre": "KGOSNI 188- ECONOMÍA NACIONAL COOPERATIVA.pdf",
    "tamano": 1863460,
    "id_drive": "1v71azWS95J3euYRZyuL8IsXejlyao_L4",
+   "sha256": "2f5c78851f0af7f7",
    "modificado": "2015-11-30T17:31:22.000Z"
   },
   {
    "nombre": "KGOSNI 189-SIN BANDERAS.pdf",
    "tamano": 1953290,
    "id_drive": "1_TnzRh2U-8lRTXKY36_woWhStexgKjrH",
+   "sha256": "62ed4864e2f58c00",
    "modificado": "2015-12-14T18:40:14.000Z"
   },
   {
    "nombre": "KGOSNI 190- LEY DEL PUEBLO VA.pdf",
    "tamano": 1722295,
    "id_drive": "1ZNJ3O950BDeKheMkBSyj2anNo73wStBf",
+   "sha256": "c074cf0772332744",
    "modificado": "2015-12-31T23:47:37.000Z"
   },
   {
    "nombre": "KGOSNI 191-PLANTEAR LA UTOPÍA.pdf",
    "tamano": 1805341,
    "id_drive": "1bEzChflglbOtfQvOVOvKCm7sBVpkuznl",
+   "sha256": "4ed432fda250f0cd",
    "modificado": "2016-01-15T21:45:50.000Z"
   },
   {
    "nombre": "KGOSNI 192-TSUNAMI CONSTITUYENTE.pdf",
    "tamano": 2161487,
    "id_drive": "1OZBKQq3kQV4T-jOspD1eHv6KZde5m6xJ",
+   "sha256": "b48c668266f7e18e",
    "modificado": "2016-02-01T01:26:56.000Z"
   },
   {
    "nombre": "KGOSNI 193-PRINCIPIOS ÉTICOS.pdf",
    "tamano": 1538688,
    "id_drive": "1H8WGeW5RUaWXq5LTBvXlS3fthtRJOlt4",
+   "sha256": "1e99195f7a28bd83",
    "modificado": "2016-02-15T17:00:44.000Z"
   },
   {
    "nombre": "KGOSNI 194-ASAMBLEA PROSTITUYENTE.pdf",
    "tamano": 2342074,
    "id_drive": "1Q_ZcsEDMeHTOKbvmP-hvTU_TeQzhlPRe",
+   "sha256": "0ccc2b7fa1e006e3",
    "modificado": "2016-03-02T05:03:19.000Z"
   },
   {
    "nombre": "KGOSNI 195-GUSTAVO, EL TESTIGO.pdf",
    "tamano": 1731287,
    "id_drive": "1_WEFbRNAcxVcFLjvqowKqdrmvllZeTGM",
+   "sha256": "516355843f185abf",
    "modificado": "2016-03-15T19:10:41.000Z"
   },
   {
    "nombre": "KGOSNI 196-ENTRE 2 FUEGOS.pdf",
    "tamano": 1686930,
    "id_drive": "1uKtWVchJ2ZaxVpFQPfpomjt_CJz4pwiy",
+   "sha256": "6c15c54678995817",
    "modificado": "2016-03-30T16:10:20.000Z"
   },
   {
    "nombre": "KGOSNI 197-A DESOBEDECER.pdf",
    "tamano": 1428842,
    "id_drive": "1Wdlankr7nofieruXnb53rPyCVnA6qdMf",
+   "sha256": "bef545fec3764075",
    "modificado": "2016-04-16T16:49:32.000Z"
   },
   {
    "nombre": "KGOSNI 198- FUERA MINERA AUTLÁN.pdf",
    "tamano": 1736496,
    "id_drive": "13NgA4VyS7ZyawDbXmehAl-gNynYPhs30",
+   "sha256": "cddbb6cbd3821060",
    "modificado": "2016-04-29T15:33:24.000Z"
   },
   {
    "nombre": "KGOSNI 199-BANCO CONSTITUYENTE.pdf",
    "tamano": 1934787,
    "id_drive": "1UGIcXgoSnhZmFmQDNnATfi8MGSkV7tK_",
+   "sha256": "77ca4b902659de0c",
    "modificado": "2016-05-14T19:20:33.000Z"
   },
   {
    "nombre": "KGOSNI 200-OTRO ESTADO ES POSIBLE.pdf",
    "tamano": 1913178,
    "id_drive": "1YeKuEyByu85HUOMvPwZWx0hiIkzoB8iM",
+   "sha256": "f40342cbd2a52fc7",
    "modificado": "2016-05-29T18:01:43.000Z"
   },
   {
    "nombre": "KGOSNI 201-ABOLICIÓN DE LOS PARTIDOS.pdf",
    "tamano": 2001932,
    "id_drive": "1ohQ4I82nUGhmjA8IU8KWmb9j30Jl5V5W",
+   "sha256": "7904118a07f1f836",
    "modificado": "2016-06-14T16:22:07.000Z"
   },
   {
    "nombre": "KGOSNI 202-POLICÍAS VIOLAN A MUJERES.pdf",
    "tamano": 1676823,
    "id_drive": "1uHl6DUyZMyKuQ-7bpp1lA9hqBvNM4PgM",
+   "sha256": "3e7be74a282d8ce0",
    "modificado": "2016-06-30T23:00:23.000Z"
   },
   {
    "nombre": "KGOSNI 203-GOBERNARNOS.pdf",
    "tamano": 1834552,
    "id_drive": "1qxL7WzcZDBxJnAN-Yl40fCtjtsJKd1XL",
+   "sha256": "ac4b4b7b3b75aaac",
    "modificado": "2016-07-13T21:50:57.000Z"
   },
   {
    "nombre": "KGOSNI 204-MADURA LA CONSTITUYENTE.pdf",
    "tamano": 2223431,
    "id_drive": "1zfENoRSfCUlSSRpESfl1qB6_gREMxSwl",
+   "sha256": "7494c54cdfb0023c",
    "modificado": "2016-08-01T01:20:28.000Z"
   },
   {
    "nombre": "KGOSNI 205-EDUCACIÓN EMANCIPADORA.pdf",
    "tamano": 2150122,
    "id_drive": "1LgaN08T774SFZQQxMTJ7Kt7vulQU8wYy",
+   "sha256": "3ed46554f47eb726",
    "modificado": "2016-08-14T17:50:36.000Z"
   },
   {
    "nombre": "KGOSNI 206-TRUMP Y EL AMASIATO.pdf",
    "tamano": 2005240,
    "id_drive": "13paPRu-b-ROOR1AIQD5wOzlDLIaMv5yK",
+   "sha256": "de117a2a4d52a0c6",
    "modificado": "2016-09-01T15:12:37.000Z"
   },
   {
    "nombre": "KGOSNI 207-PIFIA DE PEÑA NIETO.pdf",
    "tamano": 1617340,
    "id_drive": "1jh9P9-RkUVGFkKbuZAMX5pHbnQazQr9l",
+   "sha256": "9db27de7af542225",
    "modificado": "2016-09-15T01:27:27.000Z"
   },
   {
    "nombre": "KGOSNI 208-MATRIMONIO INFERNAL.pdf",
    "tamano": 1765222,
    "id_drive": "1fEohPMECzWH0rN63TDKLbaTWchfaUQs4",
+   "sha256": "394c024af0f5d2f2",
    "modificado": "2016-10-01T21:51:34.000Z"
   },
   {
    "nombre": "KGOSNI 209-GUERRA DE EXTERMINIO.pdf",
    "tamano": 1889773,
    "id_drive": "1HFR7cHZgIDfoZgo3sXuLIPMQliUFaFdG",
+   "sha256": "27e074821fa51ca0",
    "modificado": "2016-10-16T20:32:35.000Z"
   },
   {
    "nombre": "KGOSNI 210-CASA DEL TUMIN EN IZÚCAR.pdf",
    "tamano": 2026359,
    "id_drive": "1WzjlDdVXQq2cK3e0SswzxDPf_ijYoHv2",
+   "sha256": "670b632fa8dd5ff5",
    "modificado": "2016-11-01T16:15:10.000Z"
   },
   {
    "nombre": "KGOSNI 211-EL DESASTRE.pdf",
    "tamano": 1418568,
    "id_drive": "1cmU9rox0Stv6BxEnPUPkoiALGt9A5DGV",
+   "sha256": "d61ce8aefbe90861",
    "modificado": "2016-11-16T15:25:10.000Z"
   },
   {
    "nombre": "KGOSNI 212-EZLN PASAR A LA OFENSIVA.pdf",
    "tamano": 1229678,
    "id_drive": "1HpFT18miC3PA65vU76b1KpP1QYBqZcAV",
+   "sha256": "23dd0db4c56ca5ee",
    "modificado": "2016-11-29T19:54:57.000Z"
   },
   {
    "nombre": "KGOSNI 213-MÉXICO SUBTERRÁNEO.pdf",
    "tamano": 2260617,
    "id_drive": "11wClIV5q77UKIZaipYuBrScxCqYvQOGj",
+   "sha256": "4203f5d76fac4d43",
    "modificado": "2016-12-16T04:27:31.000Z"
   },
   {
    "nombre": "KGOSNI 214-NO HAY GOBIERNO.pdf",
    "tamano": 1223534,
    "id_drive": "1jn7izP_h_Rf450rSeGMkQazjbGB8Foa5",
+   "sha256": "777291fa5a058939",
    "modificado": "2016-12-31T18:41:38.000Z"
   },
   {
    "nombre": "KGOSNI 215-PLAN INMEDIATO.pdf",
    "tamano": 1909061,
    "id_drive": "1dY47Pr9OPOGEB6Cyd6yUAW7NtCTa1hqL",
+   "sha256": "912eea9e919bcc84",
    "modificado": "2017-01-15T18:39:27.000Z"
   },
   {
    "nombre": "KGOSNI 216-GRACIAS TRUMP.pdf",
    "tamano": 1930218,
    "id_drive": "1uVdRKoHNjvOc1IqXNB8c6MHItvbVJXo3",
+   "sha256": "eb4b5b01a4b21a64",
    "modificado": "2017-01-31T22:45:27.000Z"
   },
   {
    "nombre": "KGOSNI 217-TÚMIN NÁHUATL.pdf",
    "tamano": 1790264,
    "id_drive": "1l4KOHwyXdEgrckCwR0PAWd-yiZDyBMow",
+   "sha256": "2a7463b7a258b523",
    "modificado": "2017-02-14T18:13:52.000Z"
   },
   {
    "nombre": "KGOSNI 218-NON GRATO.pdf",
    "tamano": 1887251,
    "id_drive": "12G50asY8ghoJl_4yuL-kV_JWmCpi-6oA",
+   "sha256": "fb4729f4cde3abfd",
    "modificado": "2017-03-01T15:13:06.000Z"
   },
   {
    "nombre": "KGOSNI 219-NIÑOS INVISIBLES.pdf",
    "tamano": 1577593,
    "id_drive": "1HzEE28HzeRcCDj4pR8vOi5soNj34xU2D",
+   "sha256": "e279edb1819351b3",
    "modificado": "2017-03-16T04:13:26.000Z"
   },
   {
    "nombre": "KGOSNI 220-EL JEFE DE LAS BESTIAS.pdf",
    "tamano": 1544792,
    "id_drive": "1v1uns7jUGearQVi8VvZJ9OZgMLGeFkD1",
+   "sha256": "44af84b6ea983a10",
    "modificado": "2017-04-01T04:38:12.000Z"
   },
   {
    "nombre": "KGOSNI 221-LA BOTA DEL YANKI.pdf",
    "tamano": 1959448,
    "id_drive": "1QBsvBitQyDMY865FIjWCNjcBDxxy90C9",
+   "sha256": "35a6fc4c0645fdaa",
    "modificado": "2017-04-16T15:37:09.000Z"
   },
   {
    "nombre": "KGOSNI 222-AZTECAS Y NAZIS.pdf",
    "tamano": 1957176,
    "id_drive": "1JAky001nSalL6z51h3zosMoFOhc00RDM",
+   "sha256": "d1a02d4dc3d2c5c8",
    "modificado": "2017-04-30T19:20:11.000Z"
   },
   {
    "nombre": "KGOSNI 223-VENEZUELA EN VILO.pdf",
    "tamano": 1849440,
    "id_drive": "1Wpw7uOUv1eBAPeW4zSOlCIF3-OmT6jMA",
+   "sha256": "38ac8968d4d0b767",
    "modificado": "2017-05-15T01:22:54.000Z"
   },
   {
    "nombre": "KGOSNI 224-NUEVACONSTITUCIÓN.pdf",
    "tamano": 1785709,
    "id_drive": "1RhIcmf2cxlEKWAE0qchzJi9-am3KhQyg",
+   "sha256": "749f47620eaf6d97",
    "modificado": "2017-06-01T02:07:12.000Z"
   },
   {
    "nombre": "KGOSNI 225-EN LAS FAUCES.pdf",
    "tamano": 2021511,
    "id_drive": "1NdpUZoC_Z5c_6moMVaBwGsaBNHIjU0mj",
+   "sha256": "32ee649f50edac38",
    "modificado": "2017-06-14T22:28:01.000Z"
   },
   {
    "nombre": "KGOSNI 226-NOCAUT A LA OEA.pdf",
    "tamano": 1815594,
    "id_drive": "1YV7G9wKcCS_vYySMlxGW706kx2bJVWxO",
+   "sha256": "0e2b6e24a7fb1f80",
    "modificado": "2017-07-01T17:57:42.000Z"
   },
   {
    "nombre": "KGOSNI 227-VIVA COREA DEL NORTE.pdf",
    "tamano": 1924604,
    "id_drive": "1rRcFycpktlaFwsrMLkQpBa6qQOK7P4wM",
+   "sha256": "abea52378c0e142a",
    "modificado": "2017-07-15T03:38:50.000Z"
   },
   {
    "nombre": "KGOSNI 228-VENEZUELA LIBRE.pdf",
    "tamano": 1969796,
    "id_drive": "1v6mVi9Xaf4fNKJ2y4I8RnC4ZSsZ3_19m",
+   "sha256": "62846167784a9092",
    "modificado": "2017-08-01T17:34:33.000Z"
   },
   {
    "nombre": "KGOSNI 229- GUERRA DE MEDIOS.pdf",
    "tamano": 1724900,
    "id_drive": "1KLRPpENOAf1oriA48HMPfycRFq41QL6G",
+   "sha256": "909198e3f421f1e9",
    "modificado": "2017-08-15T03:30:59.000Z"
   },
   {
    "nombre": "KGOSNI 230-EL DECLIVE DE LAS ABEJAS.pdf",
    "tamano": 2204540,
    "id_drive": "1oBD9_Z2ck50eNXXua9W3c2Y8i3fmbb0a",
+   "sha256": "fdb056a42d3d2be4",
    "modificado": "2017-09-04T20:16:47.000Z"
   },
   {
    "nombre": "KGOSNI 231-EL DICTADOR.pdf",
    "tamano": 1546534,
    "id_drive": "1JIbk9iZCjrlx4pQAoHbJ0sYJb4f38PyK",
+   "sha256": "6da78600e0e63afb",
    "modificado": "2017-09-15T14:47:17.000Z"
   },
   {
    "nombre": "KGOSNI 232-CONGRESO ALTERNATIVO.pdf",
    "tamano": 1765940,
    "id_drive": "1JPdPVMrOpCN8b24uo2VQZSOCAK7rpkI2",
+   "sha256": "73175e9adc25fe27",
    "modificado": "2017-09-29T20:29:43.000Z"
   },
   {
    "nombre": "KGOSNI 233-PAPA HEREJE.pdf",
    "tamano": 1699929,
    "id_drive": "1t3IUEGbfAv5S6waCjpqNMfc-lFMYhckL",
+   "sha256": "0c12c11971af6f19",
    "modificado": "2017-10-17T21:55:06.000Z"
   },
   {
    "nombre": "KGOSNI 234-CATALUÑA INDEPENDIENTE.pdf",
    "tamano": 2077009,
    "id_drive": "1rAxY3VrKpcr9iXXUurSck01Bne9zF5w6",
+   "sha256": "5df7ff84e4e492a8",
    "modificado": "2017-10-31T23:17:33.000Z"
   },
   {
    "nombre": "KGOSNI 235-UN TUMIN, UN MINUTO.pdf",
    "tamano": 1808456,
    "id_drive": "1qNykQSSpukVkQgHcNq-pvxH6geFD4TDD",
+   "sha256": "c37f0087951f7b48",
    "modificado": "2017-11-15T22:08:38.000Z"
   },
   {
    "nombre": "KGOSNI 236-EN DEFENSA DEL FRAUDE.pdf",
    "tamano": 2120265,
    "id_drive": "1qwPP-KC2IxPzd8SlVosDYh26CO6oMn8N",
+   "sha256": "8e8e4fe0a1c20cb6",
    "modificado": "2017-12-01T03:41:26.000Z"
   },
   {
    "nombre": "KGOSNI 237-HONDURAS DICE BASTA.pdf",
    "tamano": 1848458,
    "id_drive": "1DRXavUY_jtmLdnreddqs5aEOOP7N-cHf",
+   "sha256": "dec4c24344b288ba",
    "modificado": "2017-12-14T19:31:19.000Z"
   },
   {
    "nombre": "KGOSNI 238-PROHIBIDO DENUNCIAR.pdf",
    "tamano": 1827238,
    "id_drive": "1A00lwA3RLlG9_ACWeJVF_r5mlc51f43I",
+   "sha256": "5aa81615719ba2c7",
    "modificado": "2017-12-30T16:39:38.000Z"
   },
   {
    "nombre": "KGOSNI 239-PARA INICAR EL AÑO.pdf",
    "tamano": 1751406,
    "id_drive": "1h_Rr1EMRj7UdvliUhZYePOW7dNLYtPhS",
+   "sha256": "b3fd451ad2bb29f1",
    "modificado": "2018-01-16T17:19:56.000Z"
   },
   {
    "nombre": "KGOSNI 240-PAÍSES DE MIERDA-corregido p. 5.pdf",
    "tamano": 1731566,
    "id_drive": "1IOgrkE56-_NMgca5ZfF0p_0gixASSqY_",
+   "sha256": "eb134efc97af1f0b",
    "modificado": "2018-01-31T22:52:28.000Z"
-  },
-  {
-   "nombre": "KGOSNI 240-PAÍSES DE MIERDA.pdf",
-   "tamano": 2173316,
-   "id_drive": "1_3CAQ2pLpPQ4nRH8d-nej3vFGbPWCqMY",
-   "modificado": "2018-01-30T17:19:34.000Z"
   },
   {
    "nombre": "KGOSNI 241-SE ACCIDENTA MARICHUY.pdf",
    "tamano": 1512746,
    "id_drive": "1Q02NzAZRzrHQx701F9sD3NF2Rts201qg",
+   "sha256": "cace8a326312269a",
    "modificado": "2018-02-15T17:38:26.000Z"
   },
   {
    "nombre": "KGOSNI 242-TUMIN EN LA UVI.pdf",
    "tamano": 2001246,
    "id_drive": "1ZihDRlwzrsbP57zgzRKgf_WvIoa4AN5F",
+   "sha256": "92fcd608e7ded75c",
    "modificado": "2018-03-01T04:16:48.000Z"
   },
   {
    "nombre": "KGOSNI 243-DECRECER PARA SOBREVIVIR.pdf",
    "tamano": 1646963,
    "id_drive": "1GmB8aFVUg2UL8MheL-cyEDyxE08EsD5W",
+   "sha256": "02633002423c032d",
    "modificado": "2018-03-14T21:15:33.000Z"
   },
   {
    "nombre": "KGOSNI 244-CNTE RECHAZA A CANDIDATOS.pdf",
    "tamano": 2151016,
    "id_drive": "1egeJlRVRWS1oHjlPG3OcT4JWrT_fFt_X",
+   "sha256": "b084e040af3daa14",
    "modificado": "2018-03-30T21:13:02.000Z"
   },
   {
    "nombre": "KGOSNI 245-ARMAS CÍNICAS.pdf",
    "tamano": 2029019,
    "id_drive": "1m-Px0x1b7hau_1m0WkNPYjp7mWAHM8xb",
+   "sha256": "c2afe7f261d12416",
    "modificado": "2018-04-15T20:56:26.000Z"
   },
   {
    "nombre": "KGOSNI 246-ECONOMÍA AZUL.docx.pdf",
    "tamano": 1645942,
    "id_drive": "17W6ksiezYHMsU3Ljs10zaJZpnDj7C3_Y",
+   "sha256": "ec72558c5d039c38",
    "modificado": "2018-04-30T16:21:25.000Z"
   },
   {
    "nombre": "KGOSNI 247-EL FRAUDE VA.pdf",
    "tamano": 1428391,
    "id_drive": "1w2CauGpQYysvUxpqQa0EvxnhkHF_ql5c",
+   "sha256": "97f29b90d13883a4",
    "modificado": "2018-05-13T20:46:28.000Z"
   },
   {
    "nombre": "KGOSNI 248-MÉXICO Y VENEZUELA.pdf",
    "tamano": 1807449,
    "id_drive": "10yBls-_09AdAcrTXgQqZbbR9DtpVqo4q",
+   "sha256": "a272ffe9453f9a7a",
    "modificado": "2018-05-30T16:58:51.000Z"
   },
   {
    "nombre": "KGOSNI 249-EL EFECTO CHERÁN.pdf",
    "tamano": 1752874,
    "id_drive": "1Ohs2Mxwxpua959UIB9nOKUzNr_AA3fdW",
+   "sha256": "3dd5c61aa06b58eb",
    "modificado": "2018-06-14T19:16:26.000Z"
-  },
-  {
-   "nombre": "KGOSNI 250-EDUCACIÓN ZOMBI--.pdf",
-   "tamano": 1454780,
-   "id_drive": "1ybiJQI1QZIEokxbdOjoiyl4BOySXWtOY",
-   "modificado": "2018-07-01T02:50:53.000Z"
   },
   {
    "nombre": "KGOSNI 250-EDUCACIÓN ZOMBI-1.pdf",
    "tamano": 1471208,
    "id_drive": "1yx0ksilfgVRRDbNvNsEc3dlSomU5-Fyq",
+   "sha256": "8112eb8ba3946244",
    "modificado": "2018-06-30T19:13:23.000Z"
   },
   {
    "nombre": "KGOSNI 251-MÁS REFRESCOS,MENOS CEREBRO-1.pdf",
    "tamano": 1299819,
    "id_drive": "1I5nzfHigarH0diTD_WRTaFgEOX2lLfLN",
+   "sha256": "d88556a237f698a0",
    "modificado": "2018-07-17T19:36:01.000Z"
-  },
-  {
-   "nombre": "KGOSNI 251-MÁS REFRESCOS,MENOS CEREBRO.pdf",
-   "tamano": 1279887,
-   "id_drive": "1JhRGB_NWrzbUUDRoSU1v2tHKlbwg_7-W",
-   "modificado": "2018-07-16T19:42:53.000Z"
   },
   {
    "nombre": "KGOSNI 252-EL VIGILANTE-1.pdf",
    "tamano": 1863706,
    "id_drive": "1qdtPoNJ--zpAkIkOKCFFWsAjBE5dG0mt",
+   "sha256": "10b91d5832638b25",
    "modificado": "2018-07-31T04:26:13.000Z"
   },
   {
    "nombre": "KGOSNI 253-TUMIN ZAPOTECO-1.pdf",
    "tamano": 1748744,
    "id_drive": "1kz5fYxF4mNdYnxS-76vccN3vE84CszKQ",
+   "sha256": "163af414dcaf7a52",
    "modificado": "2018-08-14T04:37:31.000Z"
-  },
-  {
-   "nombre": "KGOSNI 253-TUMIN ZAPOTECO.pdf",
-   "tamano": 1748504,
-   "id_drive": "1FNeTxvCMSxKCs0sNuH1U0OF3JLyDCkDZ",
-   "modificado": "2018-08-14T04:00:38.000Z"
   },
   {
    "nombre": "KGOSNI 254-MÁS DE LO MISMO.pdf",
    "tamano": 1638692,
    "id_drive": "1LYG6vHuqr1XGC7V3dBbP66PutQ4R4mFp",
+   "sha256": "0b05294f9ab99d18",
    "modificado": "2018-08-30T17:02:38.000Z"
   },
   {
    "nombre": "KGOSNI 255-POLÍTICOS SIN LLENADERA.pdf",
    "tamano": 2084234,
    "id_drive": "1HFk1MFAwmwXKU5f7gitL0RFMKtb7PEt4",
+   "sha256": "8ae6dc5b00418ab7",
    "modificado": "2018-09-15T16:51:43.000Z"
   },
   {
    "nombre": "KGOSNI 256-YO PREFIERO EL LAGO.pdf",
    "tamano": 1770103,
    "id_drive": "1NMzhqQaJvKrgxYxOokhb6P0f8rwZvAhC",
+   "sha256": "8b597c936cd0ed5f",
    "modificado": "2018-10-01T03:26:16.000Z"
   },
   {
    "nombre": "KGOSNI 257-MONUMENTO A LA ESTUPIDEZ-.pdf",
    "tamano": 1378675,
    "id_drive": "1Ia1G_a3ISVu5wPM5XJg8kMbCYSQ7xTS3",
+   "sha256": "975f7bb3302d3bac",
    "modificado": "2018-10-15T02:17:46.000Z"
   },
   {
    "nombre": "KGOSNI 258-FUERA MINERAS.pdf",
    "tamano": 1759511,
    "id_drive": "17ZnkS2PMuASyaiFsF3HkoqPljrKzUM5R",
+   "sha256": "921c4a49268c4ecb",
    "modificado": "2018-10-30T21:24:28.000Z"
   },
   {
    "nombre": "KGOSNI 259-NACIONALIZAR LA BANCA.pdf",
    "tamano": 1789369,
    "id_drive": "16RG-8d20HAR5V2PsbJ6NbposUCHTkSa7",
+   "sha256": "1f4de6bb5f8303a5",
    "modificado": "2018-11-18T05:13:13.000Z"
   },
   {
    "nombre": "KGOSNI 260-EL TREN MAYA.pdf",
    "tamano": 1562408,
    "id_drive": "1M8cWzcZax9OqY6GmtNR443bH2Fzo_6hC",
+   "sha256": "623b47580c394a9b",
    "modificado": "2018-12-02T01:49:24.000Z"
   },
   {
    "nombre": "KGOSNI 261-SINVERGÜENZAS.pdf",
    "tamano": 1742593,
    "id_drive": "17hs-dMzOxtoPO5RwikHtJVl1nunhBepo",
+   "sha256": "47e191746beb9274",
    "modificado": "2018-12-12T19:55:23.000Z"
   },
   {
    "nombre": "KGOSNI 262-CONTINÚA CASTA DORADA.pdf",
    "tamano": 1446727,
    "id_drive": "1EVB6DbF4-ZP-pVb2mjTO_BrMF8dE7TgC",
+   "sha256": "7e7c2358d7cf4782",
    "modificado": "2018-12-31T01:32:10.000Z"
   },
   {
    "nombre": "KGOSNI 263-MILITARES DEL CHAPO.pdf",
    "tamano": 1241311,
    "id_drive": "1IndZZDmex8tUmBs4-Gossa0XFetrLpvM",
+   "sha256": "d8267cbf9d46f41e",
    "modificado": "2019-01-15T18:26:53.000Z"
   },
   {
    "nombre": "KGOSNI 264-MÉXICO RECONOCE A MADURO.pdf",
    "tamano": 1596946,
    "id_drive": "1XNHCWd9MFzwAqGA7Ja11pI6jvdixzxN5",
+   "sha256": "7bc88a86a4fe60ac",
    "modificado": "2019-02-01T17:57:38.000Z"
   },
   {
    "nombre": "KGOSNI 265-EL ROBO DEL SIGLO.pdf",
    "tamano": 1176683,
    "id_drive": "1l12_04s75XqGYwO8_77HZpx_jvVJVo-L",
+   "sha256": "a2db8c8b229ff530",
    "modificado": "2019-02-16T01:00:12.000Z"
   },
   {
    "nombre": "KGOSNI 266-AMLO vs. ONGs.pdf",
    "tamano": 1374943,
    "id_drive": "1RlpmxAVFrpqWhJmzhQZ7F3VbA_NkYtDu",
+   "sha256": "4d1f430b98b1b8f6",
    "modificado": "2019-03-01T05:13:16.000Z"
   },
   {
    "nombre": "KGOSNI 267-CNN MIENTE.pdf",
    "tamano": 1524852,
    "id_drive": "1TdQfhEeAv1Ig1nxxe5Nzp-1SGzdngtPX",
+   "sha256": "d21583920f14586b",
    "modificado": "2019-03-16T20:51:24.000Z"
   },
   {
    "nombre": "KGOSNI 268-SOCIALISMO ES AMOR.pdf",
    "tamano": 1704258,
    "id_drive": "1mc_d9oKF4gLAfwk6dqQaNMWA6xmqRddN",
+   "sha256": "57bde52c1cc8a727",
    "modificado": "2019-04-01T21:11:41.000Z"
   },
   {
    "nombre": "KGOSNI 269-A DONDE VA MÉXICO.pdf",
    "tamano": 2122693,
    "id_drive": "1rnqMgnRHfYOvtGAb0axJiXqB-rI4cqEU",
+   "sha256": "b3050cd84c634e66",
    "modificado": "2019-04-14T19:29:06.000Z"
   },
   {
    "nombre": "KGOSNI 270-EL ISTMO ES NUESTRO.pdf",
    "tamano": 1553858,
    "id_drive": "1xmV9jwANbW65qCNwlxzMUnFzonkf-wJg",
+   "sha256": "d7c062f1c64cc2d4",
    "modificado": "2019-04-29T18:08:45.000Z"
   },
   {
    "nombre": "KGOSNI 271-AUTONOMÍA ES LA TIRADA.pdf",
    "tamano": 1401366,
    "id_drive": "14wT-S9eIO4t2xJg3cYp82rtadHJRXKAn",
+   "sha256": "b11827d9a9972c04",
    "modificado": "2019-05-15T02:43:01.000Z"
   },
   {
    "nombre": "KGOSNI 272-LA VIOLENCIA NO ES ANORMAL.pdf",
    "tamano": 1291167,
    "id_drive": "1O5JaDFNpaY7B4PXuqDnRVwqBhBzNeHKl",
+   "sha256": "9f31612ab70b95b1",
    "modificado": "2019-05-31T19:40:48.000Z"
   },
   {
    "nombre": "KGOSNI 273-MÉXICO TRÁGICO.pdf",
    "tamano": 1571447,
    "id_drive": "1qeKMrZz0X9AcfvLkmV2su1xavHkLB2NC",
+   "sha256": "d82834055ed5ccb8",
    "modificado": "2019-06-15T17:21:15.000Z"
   },
   {
    "nombre": "KGOSNI 274-TMEC.pdf",
    "tamano": 1403895,
    "id_drive": "1lXTXqqwV5gC3awwSEnR1LQ1RNjDloByF",
+   "sha256": "978156f00ca4d63b",
    "modificado": "2019-06-29T19:06:50.000Z"
   },
   {
    "nombre": "KGOSNI 275-TESOPACO.pdf",
    "tamano": 1593257,
    "id_drive": "1oH4Dii-C7X5ds7BPi38XHRDiMgp9YDqj",
+   "sha256": "5001169fe75c7c78",
    "modificado": "2019-07-15T20:51:10.000Z"
   },
   {
    "nombre": "KGOSNI 276-NO ALINEADOS.pdf",
    "tamano": 1730311,
    "id_drive": "16-8aUj4qD5DVexQjQtL-8sOGFoCetabw",
+   "sha256": "3d21380c8b02ee79",
    "modificado": "2019-07-31T19:56:48.000Z"
   },
   {
    "nombre": "KGOSNI 277-LA REALIDAD COMO ENEMIGA.pdf",
    "tamano": 1825416,
    "id_drive": "1NlctvWUhtLE_O5cd4n1L9GrosB3s-Um8",
+   "sha256": "de63d3bfb8b86b7e",
    "modificado": "2019-08-15T22:54:44.000Z"
   },
   {
    "nombre": "KGOSNI 278-NADIE NACE GAY.pdf",
    "tamano": 1625217,
    "id_drive": "1eNpLJxu83GuGFQuk6YYZgpn3PoJPVUb3",
+   "sha256": "9725ca35313009b5",
    "modificado": "2019-08-31T02:15:36.000Z"
   },
   {
    "nombre": "KGOSNI 279-CADA 40 SEGUNDOS.pdf",
    "tamano": 1232032,
    "id_drive": "1synv9TB9B1nJBCtfW-pq6hezGRL9YHJy",
+   "sha256": "f77a1024e1b2a2ee",
    "modificado": "2019-09-15T20:50:53.000Z"
   },
   {
    "nombre": "KGOSNI 280-DERECHO AL DINERO.pdf",
    "tamano": 2426915,
    "id_drive": "15-Z2toq3VtXkxAEPV4M-KXeFV9dgnhxJ",
+   "sha256": "d5e82186d31c92f8",
    "modificado": "2019-09-30T23:46:22.000Z"
   },
   {
    "nombre": "KGOSNI 281-PEOR QUE EL PRI.pdf",
    "tamano": 1717618,
    "id_drive": "1GXHBrH8_fEtqoWoQu50ldY8kKVD3PZHV",
+   "sha256": "4dbb69d881a80a91",
    "modificado": "2019-10-14T03:24:35.000Z"
   },
   {
    "nombre": "KGOSNI 282-MIENTE LA 4T.pdf",
    "tamano": 2190873,
    "id_drive": "1jZlrC_qooa8uwmmIIu_gSWjgFj5Vy8pD",
+   "sha256": "75bd61291ef72ef6",
    "modificado": "2019-10-30T21:10:02.000Z"
   },
   {
    "nombre": "KGOSNI 283-FASCISMO EN BOLIVIA.pdf",
    "tamano": 2682838,
    "id_drive": "1urQ4lawLfiXcERnI0lLr_zv3NwMv3Khf",
+   "sha256": "cd3e26b3bac75315",
    "modificado": "2019-11-14T18:18:49.000Z"
   },
   {
    "nombre": "KGOSNI 284-NO FUE CRIMEN DE ESTADO.pdf",
    "tamano": 2133960,
    "id_drive": "1pp4ZZP6CllR3aIqXxBeVtKUwFda8WDoE",
+   "sha256": "fbc03554e999af1a",
    "modificado": "2019-11-26T22:06:30.000Z"
   },
   {
    "nombre": "KGOSNI 285-LITIO MEXICANO.pdf",
    "tamano": 2446219,
    "id_drive": "18Fvae6uckCwLOAhQBWcj9wkUOlxs_7K5",
+   "sha256": "53dac9d1e9083f7b",
    "modificado": "2019-12-14T16:56:24.000Z"
   },
   {
    "nombre": "KGOSNI 286-TREN DEL DESPOJO.pdf",
    "tamano": 1999738,
    "id_drive": "1IpNu_Rlukn5Xm2eSAbR45FwG2bshO488",
+   "sha256": "e2d767ca9c1ffa2b",
    "modificado": "2019-12-26T18:43:15.000Z"
   },
   {
    "nombre": "KGOSNI 287-4A ANIQUILACIÓN.pdf",
    "tamano": 2886430,
    "id_drive": "1LQtH0NlOF8Rs1qufR7ChyUdlm1SLFA9C",
+   "sha256": "44ae82c9b4a492b4",
    "modificado": "2020-01-15T05:06:31.000Z"
   },
   {
    "nombre": "KGOSNI 288-NIÑOS ARMADOS.pdf",
    "tamano": 2188396,
    "id_drive": "17D3Fk79A9F2fX3JEH30uzwlIfc9031Lj",
+   "sha256": "d37ae94359769835",
    "modificado": "2020-01-27T04:52:02.000Z"
   },
   {
    "nombre": "KGOSNI 289-GUERRA BIOLÓGICA.pdf",
    "tamano": 2843365,
    "id_drive": "1llidR2njweCtay4Sm4auPvd8Z_Dy_thV",
+   "sha256": "ee11719c91439957",
    "modificado": "2020-02-14T03:20:53.000Z"
   },
   {
    "nombre": "KGOSNI 290-PARO NACIONAL.pdf",
    "tamano": 2464341,
    "id_drive": "1LyDttVjZkhuOpPwxLWt1ADhVjcNPFLgS",
+   "sha256": "34d9e61cd1dc9b69",
    "modificado": "2020-02-28T17:55:11.000Z"
   },
   {
    "nombre": "KGOSNI 291-LA 4T NO EXISTE.pdf",
    "tamano": 2484230,
    "id_drive": "1sKuipFJ4QJRqWqbiKe5aFM6zYHqyD39X",
+   "sha256": "4fdb0fa55527e59b",
    "modificado": "2020-03-13T18:59:45.000Z"
   },
   {
    "nombre": "KGOSNI 292-LAINVENCIÓN DE UNA EPIDEMIA.pdf",
    "tamano": 2090906,
    "id_drive": "1YPdSrDMygmFR3J5QCM9YkbSugvWIUhVg",
+   "sha256": "4280c386ac8aed39",
    "modificado": "2020-03-27T22:45:13.000Z"
   },
   {
    "nombre": "KGOSNI 293-SALIR DE LA CAVERNA.pdf",
    "tamano": 1988424,
    "id_drive": "12zObcPzjJy7kwinCiRFgil8ox7BD_XRk",
+   "sha256": "07bba93055766c5d",
    "modificado": "2020-04-14T04:27:18.000Z"
   },
   {
    "nombre": "KGOSNI 294-CORONACRACIA.pdf",
    "tamano": 2131831,
    "id_drive": "1XGgFkIrSYWoLP4Kk2sK6ZYcNBwYYMBqw",
+   "sha256": "2f8c65892fddf700",
    "modificado": "2020-04-28T01:57:51.000Z"
   },
   {
    "nombre": "KGOSNI 295-VIRUS FALSO, MUERTES REALES.pdf",
    "tamano": 2286586,
    "id_drive": "1OmahtOpFX6kTs7uHLYC4NsjiL4NJFfCn",
+   "sha256": "9e2d1a81e2e44981",
    "modificado": "2020-05-13T02:07:14.000Z"
   },
   {
    "nombre": "KGOSNI 296-MAFIA DE LA OMS.pdf",
    "tamano": 2630668,
    "id_drive": "129zwgBhncNq1kweOtWChZizqgqXIpogb",
+   "sha256": "6448842231114ba4",
    "modificado": "2020-05-28T21:12:07.000Z"
   },
   {
    "nombre": "KGOSNI 297-PLANDEMIA.pdf",
    "tamano": 3233566,
    "id_drive": "1UGdyORX0t8HktieMBl9DzXhqBTpcN-7L",
+   "sha256": "89cbf6aaeeab1c0d",
    "modificado": "2020-06-12T18:52:18.000Z"
   },
   {
    "nombre": "KGOSNI 298-RUTINA NEOLIBERAL.pdf",
    "tamano": 2476456,
    "id_drive": "1sYnUV9_nW0Yck-9tti1ckzYi443_zg6a",
+   "sha256": "e16b8b82be04e0ba",
    "modificado": "2020-06-27T19:59:38.000Z"
   },
   {
    "nombre": "KGOSNI 299-MÁS NEOLIBERALISMO.pdf",
    "tamano": 2299366,
    "id_drive": "1-6KqSQ1tAHv3FiZbDcDHfyB9jTKv9u0F",
+   "sha256": "f6ce33f5074d3359",
    "modificado": "2020-07-11T20:50:20.000Z"
   },
   {
    "nombre": "KGOSNI 300-ABAJO LA MASCARILLA.pdf",
    "tamano": 2354162,
    "id_drive": "1RPEjPNZA6WosT_pz5SY0C_Q4D32ZeTfx",
+   "sha256": "06a6d09238e1bd81",
    "modificado": "2020-07-28T00:36:30.000Z"
   },
   {
    "nombre": "KGOSNI 301-ROMPEN LA CUARENTENA.pdf",
    "tamano": 2220696,
    "id_drive": "1zIH9LjmiCo-rV2BmtTgPa-J87bfeU8I8",
+   "sha256": "43f790014cc8d6ba",
    "modificado": "2020-08-14T02:23:23.000Z"
   },
   {
    "nombre": "KGOSNI 302-EU ASALTA FLOTA IRANÍ.pdf",
    "tamano": 1847107,
    "id_drive": "1FHHQ-4dH3txfFGo8_OGh2UVdd_txcCc6",
+   "sha256": "476f3c80eb6b5d90",
    "modificado": "2020-08-28T23:39:45.000Z"
   },
   {
    "nombre": "KGOSNI 304-CAMINO ROJO.pdf",
    "tamano": 2097598,
    "id_drive": "1SklaR1Hws8ei7ZTYa5SSoYgun1OBNLYK",
+   "sha256": "638f567e366496e1",
    "modificado": "2020-09-30T19:20:35.000Z"
   },
   {
    "nombre": "KGOSNI 305-PRIVATIZAN PENALES.pdf",
    "tamano": 1883520,
    "id_drive": "1nuJ87iVTpNAbzPx-n8wfBDVzdwRFC788",
+   "sha256": "69b3e26f3cd944e8",
    "modificado": "2020-10-14T18:41:05.000Z"
   },
   {
    "nombre": "KGOSNI 306-BILL GATES.pdf",
    "tamano": 1652992,
    "id_drive": "1kwQJ85lgOei0JjnJouzvz_PzQaBFqP9F",
+   "sha256": "7e18b35be9aeee2d",
    "modificado": "2020-10-27T01:19:06.000Z"
   },
   {
    "nombre": "KGOSNI 307- TÚMIN, 10 AÑOS.pdf",
    "tamano": 2220931,
    "id_drive": "1AxhnE44Ol40_seULhk9PCe5ef3ApfGdL",
+   "sha256": "f1b5b85b783d5251",
    "modificado": "2020-11-12T01:36:10.000Z"
   },
   {
    "nombre": "KGOSNI 308-PARAMILITARES DE LA 4T.pdf",
    "tamano": 2010160,
    "id_drive": "1cN602osgCEDYxNQ65_NAbhgP3b9GDTjw",
+   "sha256": "a7f1c3112591b133",
    "modificado": "2020-11-26T02:26:13.000Z"
   },
   {
    "nombre": "KGOSNI 309-AL DIABLO CON SU PANDEMIA.pdf",
    "tamano": 1650291,
    "id_drive": "1y147U0nI8DPWgxfObUUrpnyXG8I0cWEY",
+   "sha256": "746561054161a382",
    "modificado": "2020-12-13T16:57:49.000Z"
   },
   {
    "nombre": "KGOSNI 310 - AL DIABLO CON SUS VACUNAS.pdf",
    "tamano": 1948365,
    "id_drive": "1nUY9kaYUDTjqWcqR79PqUbSSmGNCu-MK",
+   "sha256": "9dccc9eca9a6572f",
    "modificado": "2020-12-27T18:56:05.000Z"
   },
   {
    "nombre": "KGOSNI 311-CORRUPCIÓN DE LA CIENCIA.pdf",
    "tamano": 1317956,
    "id_drive": "1ILCZbS0Cp1nhBkZlvX85Arfe4cg42s-d",
+   "sha256": "a4904dc9aa0dd71e",
    "modificado": "2021-01-11T02:03:06.000Z"
   },
   {
    "nombre": "KGOSNI 312-TRIBUNAL PERUANO ACUSA.pdf",
    "tamano": 2172161,
    "id_drive": "1d775B-b5v9qQ64mEHqvsEJtsYPFXiHIi",
+   "sha256": "3f4b3e0c126597c4",
    "modificado": "2021-01-25T17:06:10.000Z"
   },
   {
    "nombre": "KGOSNI 313-TÚMIN EN EL MACO.pdf",
    "tamano": 1802842,
    "id_drive": "1-3w-zGvF0C5hV1c4dSv-EuXtUrm1m34X",
+   "sha256": "607cef276a1d260b",
    "modificado": "2021-02-11T06:06:01.000Z"
   },
   {
    "nombre": "KGOSNI 314 - GLIFOSATO EN VACUNAS.pdf",
    "tamano": 1692416,
    "id_drive": "1aVSAwwIu4ahxsFc9cv3KanmPJ9kgOdSJ",
+   "sha256": "009ce4677e187961",
    "modificado": "2021-02-25T03:04:41.000Z"
   },
   {
    "nombre": "KGOSNI 315-SOMOSUNAVOZ.pdf",
    "tamano": 1914781,
    "id_drive": "12Hb57_X4XZJuau6U_t7bAQRqVmd39f0W",
+   "sha256": "a387287a5623afb3",
    "modificado": "2021-03-13T01:51:58.000Z"
   },
   {
    "nombre": "KGOSNI 316-MORIRÁ 30% POR VACUNAS.pdf",
    "tamano": 2501368,
    "id_drive": "1gtlnfKhH7j9bw9lLrGymwziCr3v-xZlR",
+   "sha256": "28a899d6b1fb0a51",
    "modificado": "2021-03-26T22:22:09.000Z"
   },
   {
    "nombre": "KGOSNI 317-MIEDO A LA VERDAD.pdf",
    "tamano": 2259199,
    "id_drive": "1LFDfczQ9RmuwHDfADKIG77xGH8c7rYyQ",
+   "sha256": "a6e0280441257b93",
    "modificado": "2021-04-12T03:54:41.000Z"
   },
   {
    "nombre": "KGOSNI 318-PFIZER DAÑA AL CEREBRO.pdf",
    "tamano": 2508179,
    "id_drive": "1fSV7RK6oVQNso1k309jh_F0pdD926XbU",
+   "sha256": "43e19a25b61dddf4",
    "modificado": "2021-04-27T20:04:25.000Z"
   },
   {
    "nombre": "KGOSNI 319-TRANSHUMANISMO.pdf",
    "tamano": 2040413,
    "id_drive": "1bh-u_bG0vvawaq_UM5ZYlwLuoV8FBtSP",
+   "sha256": "0d2fb0d26fc94f72",
    "modificado": "2021-05-13T23:42:30.000Z"
   },
   {
    "nombre": "KGOSNI 320-OTRO TRIUNFO DEL SISTEMA.pdf",
    "tamano": 1967930,
    "id_drive": "1AuMDki6efBcI4ZpxlkLvBEsxqtqUkXjn",
+   "sha256": "a32f12b7fa67310f",
    "modificado": "2021-05-30T12:50:24.000Z"
   },
   {
    "nombre": "KGOSNI 321-PANDEMIA VA A JUICIO.pdf",
    "tamano": 2322222,
    "id_drive": "1bALEBbyEsMJfe6JZhx-wG0SJdjCHQJrh",
+   "sha256": "f7d1bab5f465026f",
    "modificado": "2021-06-15T23:41:28.000Z"
   },
   {
    "nombre": "KGOSNI 322-CERO INTERÉS.pdf",
    "tamano": 1461571,
    "id_drive": "1eIgUBXnjriXkQgv10vXALSauH8VCOV3u",
+   "sha256": "96c0cce724f8120f",
    "modificado": "2021-06-30T13:46:48.000Z"
   },
   {
    "nombre": "KGOSNI 323-TÚMIN Y BITCOIN.pdf",
    "tamano": 2103663,
    "id_drive": "1Ck-WqUuP-9PuSN8txdanACZ1vbex3bT5",
+   "sha256": "5fbc4bf53e4701f7",
    "modificado": "2021-07-13T17:49:15.000Z"
   },
   {
    "nombre": "KGOSNI 324-QUIEREN CEREBROS OBEDIENTES.pdf",
    "tamano": 2063643,
    "id_drive": "1b8dm4ToIC64SnlguXrK5ZBWsynotrM4f",
+   "sha256": "b4f844267180e4f1",
    "modificado": "2021-07-28T18:49:17.000Z"
   },
   {
    "nombre": "KGOSNI 325-SÍNDROME DE MUERTE SÚBITA.pdf",
    "tamano": 1936313,
    "id_drive": "1MaBOkO-hJds17AeGI31sBctzPHHqeifx",
+   "sha256": "11deb365d3e74385",
    "modificado": "2021-08-13T04:17:52.000Z"
   },
   {
    "nombre": "KGOSNI 326-GRAFENO EN VACUNAS.pdf",
    "tamano": 2150625,
    "id_drive": "1K22MdP4xbwsItZ_5_85RI0P9fpsttqUz",
+   "sha256": "3837529504d3abba",
    "modificado": "2021-09-03T18:14:04.000Z"
   },
   {
    "nombre": "KGOSNI 327-JAPÓN SUSPENDE VACUNAS.pdf",
    "tamano": 2526730,
    "id_drive": "10c8zwasKE-3JKQgR0yxK8Lac5ML4M1IC",
+   "sha256": "3d24cb5c956aef74",
    "modificado": "2021-09-13T15:45:00.000Z"
   },
   {
    "nombre": "KGOSNI 328-MUEREN VACUNADOS.pdf",
    "tamano": 2006830,
    "id_drive": "1YZPq_iNWJHMvMxrEAnLNcd_Whf8yLF34",
+   "sha256": "cb78e3f35077e9b9",
    "modificado": "2021-09-25T02:19:48.000Z"
   },
   {
    "nombre": "KGOSNI 329-Dinamarca y Suecia prohiben vacunas.pdf",
    "tamano": 1653368,
    "id_drive": "1EgFmTayvMlnoT-elZC4p_QQUKAe9K4yf",
+   "sha256": "3247ef5a32749e88",
    "modificado": "2021-10-13T21:25:47.000Z"
   },
   {
    "nombre": "KGOSNI 330-REALIDAD ALTERADA.pdf",
    "tamano": 1230729,
    "id_drive": "1GNl6aqJY-ucKHaGumcTa2K3NlNGLg5cw",
+   "sha256": "2e3aa6bd90e09aef",
    "modificado": "2021-10-28T04:57:18.000Z"
   },
   {
    "nombre": "KGOSNI 331-NO OBEDECEREMOS.pdf",
    "tamano": 2347742,
    "id_drive": "12QZMR-Aqv6UhCuC8orCSxjmC6UgCZwl-",
+   "sha256": "757ee966461d9eaf",
    "modificado": "2021-11-10T18:08:20.000Z"
   },
   {
    "nombre": "KGOSNI 332-VACUNADOS AÚN TIENEN REMEDIO.pdf",
    "tamano": 1830875,
    "id_drive": "1almom7wBHGPm6MWF7L9m5rpkfeW_M4gg",
+   "sha256": "7812ce867a1684c1",
    "modificado": "2021-11-24T21:54:07.000Z"
   },
   {
    "nombre": "KGOSNI 333-NAVAJAS EN LA SANGRE.pdf",
    "tamano": 2371715,
    "id_drive": "1F7c71TP9pAI_HK-21S_3wKNtiM3vDZr_",
+   "sha256": "961cd426b8030b06",
    "modificado": "2021-12-03T17:26:58.000Z"
   },
   {
    "nombre": "KGOSNI 334-Rebeliíon de las consciencias.pdf",
    "tamano": 2071365,
    "id_drive": "113i-vV9feEJR3TnFIQQw2zal_umFEwRg",
+   "sha256": "1828e96410bc309b",
    "modificado": "2021-12-16T00:18:04.000Z"
   },
   {
    "nombre": "KGOSNI 335-OMS, VACUNAS MATAN NIÑOS.pdf",
    "tamano": 2120187,
    "id_drive": "17ND8LsOk2jIRFhSgD_Hj6TvQ5BDnVDZI",
+   "sha256": "9ad2cb08d956ee86",
    "modificado": "2022-01-05T02:26:23.000Z"
   },
   {
    "nombre": "KGOSNI 336-PLANDEMIA SE DESMORONA.pdf",
    "tamano": 2880947,
    "id_drive": "1U-DLtkDBrF9Lr-eMOQiX18wOMoPZlxn8",
+   "sha256": "fc74403515811c08",
    "modificado": "2022-01-20T15:10:40.000Z"
   },
   {
    "nombre": "KGOSNI 337-LOS RENEGADOS.pdf",
    "tamano": 2280366,
    "id_drive": "1iP7CQOT5FtdrWG-VTsamPjJIK5ckF5W2",
+   "sha256": "c9b8861c5b201738",
    "modificado": "2022-02-07T17:56:40.000Z"
   },
   {
    "nombre": "KGOSNI 338-TERRAIN.pdf",
    "tamano": 2012430,
    "id_drive": "1OzUXXNtC_guVZprkmVv65jVqfovlML9b",
+   "sha256": "a982c47e1183547b",
    "modificado": "2022-02-20T15:31:42.000Z"
   },
   {
    "nombre": "KGOSNI 339-DIEZ DIARIAS.pdf",
    "tamano": 1929596,
    "id_drive": "1M4aWYHaaQrzrrTfzAsi6_ssg8_2qNRFR",
+   "sha256": "f89d1cd622d2f1cd",
    "modificado": "2022-03-09T22:51:17.000Z"
   },
   {
    "nombre": "KGOSNI 340-KENIA.pdf",
    "tamano": 2064529,
    "id_drive": "1OdgNg-BGVhZCG-o03pC3YAM-qpLl_ZRt",
+   "sha256": "79d4667136e20779",
    "modificado": "2022-03-30T17:20:57.000Z"
   },
   {
    "nombre": "KGOSNI 341-VENENO DE VÍBORA EN VACUNAS.pdf",
    "tamano": 1924091,
    "id_drive": "1pfWfY2W6xaoli2TFa369UWZ6uxCRPrnT",
+   "sha256": "9508312827339917",
    "modificado": "2022-04-14T04:14:50.000Z"
   },
   {
    "nombre": "KGOSNI 342-LIMPIEZA ÉTNICA.pdf",
    "tamano": 2312670,
    "id_drive": "1iAQF3MF8wP_emFM3DjgvPzwSYCuR0UnN",
+   "sha256": "a38ddfe22212492f",
    "modificado": "2022-06-12T03:25:15.000Z"
   },
   {
    "nombre": "KGOSNI 343-UCRANIA, OTRO ENGAÑO.pdf",
    "tamano": 1961482,
    "id_drive": "1VHj5xfLFNDcRWMiKnM4RIBgyTdpJTRKT",
+   "sha256": "2d184f12376fbfe1",
    "modificado": "2022-05-14T19:35:33.000Z"
   },
   {
    "nombre": "KGOSNI 344-NO MÁS VACUNAS.pdf",
    "tamano": 2075825,
    "id_drive": "11RYwDPZzDYu-c3aQztw9LlK2cyQKnPRV",
+   "sha256": "c263d925e286f9f4",
    "modificado": "2022-05-31T02:36:39.000Z"
   },
   {
    "nombre": "KGOSNI 345-LOS DUEÑOS DEL MUNDO.pdf",
    "tamano": 2004949,
    "id_drive": "1oo_bRwdm_Gi9YjhIf5wQRdR6oEKKfGla",
+   "sha256": "ce0f1168644495ce",
    "modificado": "2022-06-14T16:34:43.000Z"
   },
   {
    "nombre": "KGOSNI 346-CRYPTOESTAFAS.pdf",
    "tamano": 2451822,
    "id_drive": "1YG8N13v_aAZuQxHA6oalGDCBtB5s_7gi",
+   "sha256": "318db05169ca3526",
    "modificado": "2022-06-29T15:58:30.000Z"
   },
   {
    "nombre": "KGOSNI 347-TÚMIN TOLTECA.pdf",
    "tamano": 2027543,
    "id_drive": "1DiFm5oShvqVXBd6n-EeWLQKXDChckD6h",
+   "sha256": "e3bb2616ac23c803",
    "modificado": "2022-07-29T23:21:44.000Z"
   },
   {
    "nombre": "KGOSNI 348-LA VACUNA ES UN ENGAÑO.pdf",
    "tamano": 2798817,
    "id_drive": "14FFT4h-xk3oxXXc7KhftBtNlGnEqNa5d",
+   "sha256": "2ddbcdef017c8bf4",
    "modificado": "2022-08-14T23:53:04.000Z"
   },
   {
    "nombre": "KGOSNI 349-NUESTRO PUEBLO NO ES GANADO.pdf",
    "tamano": 1845780,
    "id_drive": "1JtCnzuL1BXYTNEQl03dKepGtEQiDllbZ",
+   "sha256": "dfea45b902af64c0",
    "modificado": "2022-08-26T19:24:02.000Z"
   },
   {
    "nombre": "KGOSNI 350-AMLO CULPABLE.pdf",
    "tamano": 2453905,
    "id_drive": "15jgY4eE_Ibrm0CM-Hb2po76P4QmEmfEf",
+   "sha256": "f21f8378fff254de",
    "modificado": "2022-09-12T03:40:42.000Z"
   },
   {
    "nombre": "KGOSNI 351-LA JUSTICIA EN LA 4T.pdf",
    "tamano": 2338398,
    "id_drive": "1BJ5tLpFE3WHhbBAT6KmuiROQW7uh0jT_",
+   "sha256": "25296789bcdf7fc1",
    "modificado": "2022-09-26T00:35:51.000Z"
   },
   {
    "nombre": "KGOSNI 352-CONVERSATORIOS POR LA PAZ-1.pdf",
    "tamano": 2683299,
    "id_drive": "1MfAKPHSa-zFxIjrtBlwOtQrE2BcEzA3l",
+   "sha256": "9b845788fc8b5627",
    "modificado": "2022-10-14T17:05:22.000Z"
-  },
-  {
-   "nombre": "KGOSNI 352-CONVERSATORIOS POR LA PAZ.pdf",
-   "tamano": 2681206,
-   "id_drive": "1xVx7yxVFrPhRxY_Wgr8thoR5nb4mTXKq",
-   "modificado": "2022-10-13T01:10:53.000Z"
   },
   {
    "nombre": "KGOSNI 353-EL PLAN.pdf",
    "tamano": 2002356,
    "id_drive": "1TWl5uLCdTL3lxZTZUP38JgMODAz4lxDl",
+   "sha256": "3bdbca9fd878e6d8",
    "modificado": "2022-10-30T22:00:38.000Z"
   },
   {
    "nombre": "KGOSNI 354-ESTAFA MAESTRA 4T.pdf",
    "tamano": 2662295,
    "id_drive": "1JBa-YbFXVcHqpkJqW8ASxZdIdXMOzt59",
+   "sha256": "fcfe74fd15471acc",
    "modificado": "2022-11-14T18:42:50.000Z"
   },
   {
    "nombre": "KGOSNI 355-MENINGITIS.pdf",
    "tamano": 2362806,
    "id_drive": "1cRB8iW50gGXF8ocA0E_-LNYebhHgt65I",
+   "sha256": "8fd9ccb454f2f3ea",
    "modificado": "2022-11-28T18:40:28.000Z"
   },
   {
    "nombre": "KGOSNI 356-OTRA VERDAD HISTÓRICA.pdf",
    "tamano": 2319506,
    "id_drive": "1JLFruQZ0qygCBrNdV-Svda-MsUPYl03b",
+   "sha256": "d51891b22f041b82",
    "modificado": "2022-12-12T21:39:14.000Z"
   },
   {
    "nombre": "KGOSNI 357-LA MENOS PEOR.pdf",
    "tamano": 2024099,
    "id_drive": "1irqfLge2Ufo50en07tawU1y3PcR9872O",
+   "sha256": "c349e3397887aa8a",
    "modificado": "2022-12-30T21:55:54.000Z"
   },
   {
    "nombre": "KGOSNI 358 - PEDOFILIA.pdf",
    "tamano": 2553106,
    "id_drive": "14NtGLM1VH8HOXGU_bSZh-Q0GkPPwz0Zk",
+   "sha256": "1f5a34d2e35cefcf",
    "modificado": "2023-01-13T18:36:42.000Z"
   },
   {
    "nombre": "KGOSNI 359 - LOS DUEÑOS DEL FUTURO.pdf",
    "tamano": 2325687,
    "id_drive": "1EINFNuaMwYJU4zx313lEe7N_OchRmxRy",
+   "sha256": "d6002971e7d70bca",
    "modificado": "2023-01-27T19:10:37.000Z"
   },
   {
    "nombre": "KGOSNI 360-ANARCAPULCO.pdf",
    "tamano": 2731629,
    "id_drive": "149QzcqrdmyA90Hoiu6oS5l47L2FWmWJQ",
+   "sha256": "fd1829b096d942df",
    "modificado": "2023-02-14T04:54:18.000Z"
-  },
-  {
-   "nombre": "KGOSNI 360-ANARCHAPULCO.pdf",
-   "tamano": 2730593,
-   "id_drive": "136K8v299bLXFeuobIPuFUzzcFRGFyG2c",
-   "modificado": "2023-02-14T05:48:27.000Z"
   },
   {
    "nombre": "KGOSNI 361- FESTIVAL DEL TUMIN-VERCRUZ.pdf",
    "tamano": 2105316,
    "id_drive": "1XA7Xlxw2GR_d7r_cHJnIoGz-kpbgzas6",
+   "sha256": "880ea86bb4257741",
    "modificado": "2023-03-01T21:41:36.000Z"
   },
   {
    "nombre": "KGOSNI 362 - EMISIÓN DE ESCASEZ.pdf",
    "tamano": 2285401,
    "id_drive": "1IpOF0WU0GbyFQd6Hu-JzsDxOO34XiFZ8",
+   "sha256": "39a2b1fd2c896faf",
    "modificado": "2023-03-14T18:57:31.000Z"
   },
   {
    "nombre": "KGOSNI 363-TUMIN, ELEMENTO DE NACIÓN.pdf",
    "tamano": 2374170,
    "id_drive": "1_f_YXhJIlI9idWFe_AHYfNJxvd0-olTh",
+   "sha256": "90b69d1e65ed3657",
    "modificado": "2023-03-28T17:17:49.000Z"
   },
   {
    "nombre": "KGOSNI 364-AL DIABLO ESA CIENCIA.pdf",
    "tamano": 2539827,
    "id_drive": "1jTZ5hk95ruarioM_pg1EEDQdpLvnBBHw",
+   "sha256": "2cd7393c64c41f5e",
    "modificado": "2023-04-13T17:53:35.000Z"
   },
   {
    "nombre": "KGOSNI 365-OTRA DE MILITARES.pdf",
    "tamano": 2482765,
    "id_drive": "1shMYAT-7-F7JiVwlsZZUcCeH7W_aruPA",
+   "sha256": "f7c38b1467074ff7",
    "modificado": "2023-04-26T17:35:54.000Z"
   },
   {
    "nombre": "KGOSNI 366-FERIA DEL TÚMIN EN PAPANTLA.pdf",
    "tamano": 2799742,
    "id_drive": "1nqA7mN7e1XgZvBC_EC1SuXo79k4oCdSj",
+   "sha256": "fe9df7086ff12ba7",
    "modificado": "2023-05-12T04:44:00.000Z"
   },
   {
    "nombre": "KGOSNI 367-VACUNAS E ISQUEMIA.pdf",
    "tamano": 2444680,
    "id_drive": "1tObcc2KB8kQoxAdTkTkHWE9u9ioYh_5g",
+   "sha256": "59040613fb661602",
    "modificado": "2023-05-30T21:47:24.000Z"
   },
   {
    "nombre": "KGOSNI 368-ATRAPADOS EN LAA AGENDA 2030.pdf",
    "tamano": 2250324,
    "id_drive": "1CCsCOndb3wVBULrdcqRpp7OWnMrUae4T",
+   "sha256": "c2ef0782c99d0466",
    "modificado": "2023-06-14T01:37:40.000Z"
   },
   {
    "nombre": "KGOSNI 369 - MUTILAN GENITALES A NIÑOS.pdf",
    "tamano": 2439303,
    "id_drive": "1YRYWKyG0wt_aYQKIt2IfvkzXkhSGVYU6",
+   "sha256": "c41dee3a38dc8d47",
    "modificado": "2023-06-26T21:14:04.000Z"
   },
   {
    "nombre": "KGOSNI 370-SALTAR DEL TREN.pdf",
    "tamano": 2010896,
    "id_drive": "17jXT9iON-J856uiy4m0aAsWXjPa0CT1z",
+   "sha256": "841951c1a30e1161",
    "modificado": "2023-08-01T03:06:41.000Z"
   },
   {
    "nombre": "KGOSNI 371-LIBROS COMUNISTAS.pdf",
    "tamano": 2304407,
    "id_drive": "1xwSuhCna22DO6okRRfK1On-opS-hq62Z",
+   "sha256": "7957210725e98cc7",
    "modificado": "2023-08-12T20:26:52.000Z"
   },
   {
    "nombre": "KGOSNI 372-NARCOPRESIDENTE.pdf",
    "tamano": 2470106,
    "id_drive": "1Bxk2mDEdA2Zg27vDFU184lBGPvZ-jigd",
+   "sha256": "02f43283a6e0bb2c",
    "modificado": "2023-08-26T21:24:35.000Z"
   },
   {
    "nombre": "KGOSNI 373-ESCUELA GLOBALISTA.pdf",
    "tamano": 2419413,
    "id_drive": "1rd9xNEQ6ccDgfpU15JXAElgOCZ9A4wFY",
+   "sha256": "138b4839cf3cfb61",
    "modificado": "2023-09-10T04:46:41.000Z"
   },
   {
    "nombre": "KGOSNI 374-NO MÁS REPÚBLICAS.pdf",
    "tamano": 2704326,
    "id_drive": "1o5lvFm4nuLytusgze08tHdU1pk731RVR",
+   "sha256": "5424bbd5f568d4f7",
    "modificado": "2023-09-27T13:38:34.000Z"
   },
   {
    "nombre": "KGOSNI 375 - ATAQUE SORPRESA.pdf",
    "tamano": 2276475,
    "id_drive": "1y7JngOb-X30xzSqcvo8MjuwT_i3dJ-qD",
+   "sha256": "0403bad5e02f3748",
    "modificado": "2023-10-15T06:26:20.000Z"
   },
   {
    "nombre": "KGOSNI 376-HAMAS TRABAJA PARA ISRAEL.pdf",
    "tamano": 2299546,
    "id_drive": "1nNzW8IF1JGFkvQwc8eDGO1eFzMIwf6Ud",
+   "sha256": "7596f40e50923b2d",
    "modificado": "2023-10-28T14:03:06.000Z"
   },
   {
    "nombre": "KGOSNI 377-ANA, LA ALTERNATIVA.pdf",
    "tamano": 2219003,
    "id_drive": "1UIC9GvZ5Rq328IfIZa05vfWdDwCxoKvh",
+   "sha256": "728ed4e86b3f9d22",
    "modificado": "2023-11-14T05:57:45.000Z"
   },
   {
    "nombre": "KGOSNI 378-SOCIEDAD DEL AFECTO.pdf",
    "tamano": 1715366,
    "id_drive": "1wlDAhEE0hqIQP4x2Uhy8agnUO_HH0lTo",
+   "sha256": "f2757cee16e326d7",
    "modificado": "2023-12-01T04:40:54.000Z"
   },
   {
    "nombre": "KGOSNI 379-DIOS VS ISRAEL.pdf",
    "tamano": 1916202,
    "id_drive": "1ITwrLVL2IRtdwAyL_RqPKd3hJGcBL6z0",
+   "sha256": "f175d269d2e04d50",
    "modificado": "2023-12-16T05:12:23.000Z"
   },
   {
    "nombre": "KGOSNI 380-CAÍDA DEL CABAL.pdf",
    "tamano": 1938973,
    "id_drive": "1KhJlTv3WLnyW-CFCo0ekLxb57NqhLt31",
+   "sha256": "4d674f69e336ccfb",
    "modificado": "2023-12-30T20:14:30.000Z"
   },
   {
    "nombre": "KGOSNI 381-EL JOKER DEL DINERO.pdf",
    "tamano": 2473190,
    "id_drive": "1PJl7TTISiq24Pds2LoIxdciDu_T5K3Pq",
+   "sha256": "82eebfb0d08b4084",
    "modificado": "2024-01-15T20:29:30.000Z"
   },
   {
    "nombre": "KGOSNI 382-GLOBALISTAS DESESPERADOS.pdf",
    "tamano": 2475349,
    "id_drive": "1KhSrKacwg_DpWpaCRllTV-rORgTFiqTP",
+   "sha256": "4a7bce7d14ee7a75",
    "modificado": "2024-01-29T22:06:33.000Z"
   },
   {
    "nombre": "KGOSNI 383-TÚMIN DIGITAL.pdf",
    "tamano": 2346140,
    "id_drive": "1mCxW0tN24UxcyoZiWxOwCFsEdGARAPax",
+   "sha256": "e6a6d51a878675c7",
    "modificado": "2024-02-16T03:14:23.000Z"
   },
   {
    "nombre": "KGOSNI 384-ENFERMEDAD X.pdf",
    "tamano": 2422398,
    "id_drive": "1SOVJP8jXtcKs8USJOAoq-l6_xEedbK7W",
+   "sha256": "e61d9c2aedc4ac8d",
    "modificado": "2024-02-28T22:07:00.000Z"
   },
   {
    "nombre": "KGOSNI 385-VENTA DE REFUGIOS.pdf",
    "tamano": 2213211,
    "id_drive": "1v3bH899yBFt5Pjb8KH0sZAcBJL6W1Y3F",
+   "sha256": "b963297d65d0ac07",
    "modificado": "2024-03-14T17:30:04.000Z"
   },
   {
    "nombre": "KGOSNI 386-DEBE PAGAR SALINAS PLIEGO-.pdf",
    "tamano": 2081238,
    "id_drive": "1R96FRCDZfiQ5ftufMeUfaF0E4hkRr4QV",
+   "sha256": "5f1d07ab51762fd4",
    "modificado": "2024-03-26T18:21:07.000Z"
   },
   {
    "nombre": "KGOSNI 387-CRISIS CLIMÁTICA.pdf",
    "tamano": 2076110,
    "id_drive": "1a4K8-OX6GKBhGF1ue6hrOhf89G3uOTnj",
+   "sha256": "024d1d94b1753fd5",
    "modificado": "2024-04-10T17:40:09.000Z"
   },
   {
    "nombre": "KGOSNI 388-INCENDIOS PROVOCADOS.pdf",
    "tamano": 2663857,
    "id_drive": "1P08hHg8u0tRZSCs66sxBrEt4vNqAycq8",
+   "sha256": "29c187ddf007801b",
    "modificado": "2024-04-26T07:42:54.000Z"
   },
   {
    "nombre": "KGOSNI 389-YA PERDIMOS.pdf",
    "tamano": 2594577,
    "id_drive": "1FHFua7sxh5jOGMf70VHeK40vGIOiEbgw",
+   "sha256": "905d26b32d3acd16",
    "modificado": "2024-05-10T05:43:45.000Z"
   },
   {
    "nombre": "KGOSNI 390-FRACASA TRATADO DE PANDEMIAS.pdf",
    "tamano": 2433288,
    "id_drive": "10OxkCN6SyfT0jCLsH57CbLXJSYvqwQEP",
+   "sha256": "7dfd5d99356da330",
    "modificado": "2024-05-26T07:14:12.000Z"
-  },
-  {
-   "nombre": "KGOSNI 391- EL REY DEL FRAUDE.pdf",
-   "tamano": 2544276,
-   "id_drive": "1u1RDC2a_7NTVAvyYvsoTt8Hj-STN8Inv",
-   "modificado": "2024-06-11T18:22:07.000Z"
   },
   {
    "nombre": "KGOSNI 391-EL REY DEL FRAUDE.pdf",
    "tamano": 2551425,
    "id_drive": "1IOlJwu8IkivIQ8qFgIfo_3sYvehxSzE2",
+   "sha256": "d9a9947040deb924",
    "modificado": "2024-06-09T22:37:13.000Z"
   },
   {
    "nombre": "KGOSNI 392-CAÍDA DEL SISTEMA.pdf",
    "tamano": 1978372,
    "id_drive": "1nGpXOgR4zm4sXfft0JJJFLgeKXzqwtZo",
+   "sha256": "66bd7ba4bbe6d570",
    "modificado": "2024-06-25T02:08:37.000Z"
   },
   {
    "nombre": "KGOSNI 393-TUMIN TENOXCA.pdf",
    "tamano": 2241276,
    "id_drive": "1lJPJLavDwD1BpVrX4YBJPtisA4D_F4xw",
+   "sha256": "4e1eb51883d795f7",
    "modificado": "2024-07-16T05:07:31.000Z"
   },
   {
    "nombre": "KGOSNI 394-AMLO ENGAÑÓ A MÉXICO.pdf",
    "tamano": 1953077,
    "id_drive": "19wFr1n8BLiDU565o-GQGoTs2J25RL3Ht",
+   "sha256": "15d1647ffaf475a4",
    "modificado": "2024-08-03T17:02:58.000Z"
   },
   {
    "nombre": "KGOSNI 395-MEXICANOS HUYEN A GUATEMALA-.pdf",
    "tamano": 2518003,
    "id_drive": "1UNRxtaXgnc_0SKx1eu5RQ3HluRzei6D5",
+   "sha256": "eb0eba38f448b7bb",
    "modificado": "2024-08-12T22:17:36.000Z"
   },
   {
    "nombre": "KGOSNI 396-LA IMPOSTORA.pdf",
    "tamano": 2179443,
    "id_drive": "1CmpNz6360gNdJa71RBGLoTfBarIMEhsw",
+   "sha256": "eba46adad3a95840",
    "modificado": "2024-08-24T04:04:23.000Z"
   },
   {
    "nombre": "KGOSNI 397-CAÍDA LIBRE.pdf",
    "tamano": 2270389,
    "id_drive": "1lMlKd3983OMhN6RABqreTQNhHmkkpkME",
+   "sha256": "d304883554a068d6",
    "modificado": "2024-09-07T22:56:17.000Z"
   },
   {
    "nombre": "KGOSNI 398-PRI RELOADED.pdf",
    "tamano": 2495707,
    "id_drive": "1YrbwpnVAbxunUNidiDhru-gqmW3Rctlm",
+   "sha256": "e2d3080532ed553d",
    "modificado": "2024-09-24T19:20:18.000Z"
   },
   {
    "nombre": "KGOSNI 399-MÉXICO ALTERNATIVO.pdf",
    "tamano": 2129886,
    "id_drive": "1DUHAhIPRIYhJJwcYeYRCm23GwSUPe0Jj",
+   "sha256": "33f214070a5d05b5",
    "modificado": "2024-10-07T01:57:28.000Z"
   },
   {
    "nombre": "KGOSNI 400-HERENCIA MALDITA.pdf",
    "tamano": 2961950,
    "id_drive": null,
-   "modificado": "2026-12-08",
-   "nota": "fuera de la lista de Drive (llegó por Juan o de la carpeta perdida)"
+   "sha256": "47ffc4bda5b27b5a",
+   "modificado": "2026-12-08"
   },
   {
    "nombre": "KGOSNI 401 - MÉXICO ACORRALADO.pdf",
    "tamano": 2522263,
    "id_drive": "1tfcLn80DzZECXEBLoYBF7iBjH9AMW61e",
+   "sha256": "34fc48257a4807e8",
    "modificado": "2024-11-11T05:34:32.000Z"
-  },
-  {
-   "nombre": "KGOSNI 402-PFIZER PAPERS-.pdf",
-   "tamano": 2292902,
-   "id_drive": "1bT8sO_YQ70AfKumYigRv6eh6PjWr5PzA",
-   "modificado": "2024-11-25T05:40:18.000Z"
   },
   {
    "nombre": "KGOSNI 402-PFIZER PAPERS.pdf",
    "tamano": 2293800,
    "id_drive": "1zHPH2lW0FcgvuP2uQUQesp4pKYvmSJaq",
+   "sha256": "5158abee828aefe7",
    "modificado": "2024-11-25T03:54:06.000Z"
   },
   {
    "nombre": "KGOSNI 403-ESTADO DE TERROR.pdf",
    "tamano": 2298508,
    "id_drive": "1RxLv5Hc3kNP9E6f-q_dK3j8JzjVdEZS_",
+   "sha256": "d06b778045e4509a",
    "modificado": "2024-12-09T02:41:43.000Z"
   },
   {
    "nombre": "KGOSNI 404-NO VOTAREMOS.pdf",
    "tamano": 2163369,
    "id_drive": "16ImGaMZPxqW3XCxvur0suA-kjffHN0wd",
+   "sha256": "884958da55c2f254",
    "modificado": "2024-12-25T19:58:52.000Z"
   },
   {
    "nombre": "KGOSNI 405-A PULSO.pdf",
    "tamano": 2920501,
    "id_drive": "1nQQCGp7sJ6uuetbNJVGhheQYwQ4-FmXK",
+   "sha256": "1733c5fa528c18c4",
    "modificado": "2025-01-08T15:11:39.000Z"
   },
   {
    "nombre": "KGOSNI 406-TRUMP.pdf",
    "tamano": 2252598,
    "id_drive": "1pjKyBcApKlyN0eYwBUrgKT9vo7UGlkTt",
+   "sha256": "b3bb58a2f7778f04",
    "modificado": "2025-01-25T21:25:11.000Z"
   },
   {
    "nombre": "KGOSNI 407-EL REHÉN.pdf",
    "tamano": 1486176,
    "id_drive": "1vMK0RCSQqiuypS9bUKbIAd-Fhuvtu00_",
+   "sha256": "8f78741773a240cd",
    "modificado": "2025-02-10T23:02:05.000Z"
   },
   {
    "nombre": "KGOSNI 408-REVOLUCIÓN EN MARCHA.pdf",
    "tamano": 1941091,
    "id_drive": "1B1XY5AyW6aCyfFT_rgM2xCHP2GUTtv8-",
+   "sha256": "61d7a52067b30c64",
    "modificado": "2025-02-23T22:05:53.000Z"
-  },
-  {
-   "nombre": "KGOSNI 409-GUERRA CONTRA LA HUMANIDAD-1.pdf",
-   "tamano": 1676894,
-   "id_drive": "1ayCa63t-6yBOXch-TRNXicUnJ2ZMuvXt",
-   "modificado": "2025-03-10T20:18:12.000Z"
   },
   {
    "nombre": "KGOSNI 409-GUERRA CONTRA LA HUMANIDAD.pdf",
    "tamano": 1676934,
    "id_drive": "1kXJlzYs32K37v3w6p4FvaB0a9sQFv_62",
+   "sha256": "2167e4bb53d0203c",
    "modificado": "2025-03-10T15:23:30.000Z"
   },
   {
    "nombre": "KGOSNI 410-TEUCHITLÁN.pdf",
    "tamano": 1457953,
    "id_drive": "1UzLEvEtQn4Gv-6oBqFqUH_wifIkCViyT",
+   "sha256": "5777b909c037bd43",
    "modificado": "2025-03-24T22:00:04.000Z"
   },
   {
    "nombre": "KGOSNI 411-ESTADO DE EXTERMINIO.pdf",
    "tamano": 1548945,
    "id_drive": "1ugfZ-ZPVBmTcFAyXcVWwBtz7LSI6tk4m",
+   "sha256": "62baff620fe35a2b",
    "modificado": "2025-04-08T03:27:03.000Z"
   },
   {
    "nombre": "KGOSNI 412-GOBIERNO CÓMPLICE DE LA OMS.pdf",
    "tamano": 1768307,
    "id_drive": "1O2tLHi22MZbUTAF26Lly7nqBIS9o5Csz",
+   "sha256": "a98bbf54218abf09",
    "modificado": "2025-04-25T03:46:26.000Z"
   },
   {
    "nombre": "KGOSNI 413-AGENDA 2030 CONTRA LOS DH.pdf",
    "tamano": 1866915,
    "id_drive": "1jUBh80AHpStuwyuAv7L2w8Cu_tdwxBzD",
+   "sha256": "0e962474069a41d9",
    "modificado": "2025-05-08T19:05:22.752Z"
   },
   {
    "nombre": "KGOSNI 414-MÉXICO CON LAS PLANDEMIAS.pdf",
    "tamano": 2495107,
    "id_drive": "1bTLYLrRX7BJMaws_Mqeww03NRAC-Q0no",
+   "sha256": "57ff3d85d2c2542e",
    "modificado": "2025-05-26T17:15:46.934Z"
   },
   {
    "nombre": "KGOSNI 415-TRES GOLPES DE ESTADO.pdf",
    "tamano": 1771590,
    "id_drive": "127veD-zCvrfs-MiqzFdqX_bVPBCtB9FJ",
+   "sha256": "8b2d24672618759d",
    "modificado": "2025-06-09T13:20:44.292Z"
   },
   {
    "nombre": "KGOSNI 416-BILDERBERG 2025.pdf",
    "tamano": 2168768,
    "id_drive": "12jKuCT4XJW8BAyGl60GEL1r-LLEeeZYA",
+   "sha256": "515cf56bea076232",
    "modificado": "2025-06-25T19:16:54.253Z"
   },
   {
    "nombre": "KGOSNI 417 - IATROGENIA PLANDÉMICA.pdf",
    "tamano": 2092871,
    "id_drive": "1Bj6pRssTeLpY9shm9vZYVIFM1MVuS_uR",
+   "sha256": "cd149d2325c62899",
    "modificado": "2025-07-09T18:58:27.185Z"
   },
   {
    "nombre": "KGOSNI 418 - LA BOTA DEL YANQUI-2a parte.pdf",
    "tamano": 1934608,
    "id_drive": "1p7JWX27ldFVOI_F_wyFofDW2Lj8S_wVX",
+   "sha256": "e0c56624e9d59877",
    "modificado": "2025-07-24T03:56:56.762Z"
   },
   {
    "nombre": "KGOSNI 419-EL MACHISMO DE SHEINBAUM.pdf",
    "tamano": 2227671,
    "id_drive": "1SZv3hgPitmfmRR8v-3hDQFBCQPzHPucc",
+   "sha256": "c0559a59488ce827",
    "modificado": "2025-08-07T15:24:06.294Z"
   },
   {
    "nombre": "KGOSNI 420-EL TSUNAMI QUE VIENE.pdf",
    "tamano": 3285629,
    "id_drive": "1czu_JA18P9zI9MxWOxLeoGMCNHoftXqc",
+   "sha256": "d0a70030c68a566e",
    "modificado": "2025-08-24T15:28:06.000Z"
   },
   {
    "nombre": "KGOSNI 421-QUÉ ES MÁS PELIGROSO.pdf",
    "tamano": 3147001,
    "id_drive": "1xHmlVrzl7iwXYDAmwsQFqtHyk4W-ryXn",
+   "sha256": "b11a45aecdf82a13",
    "modificado": "2025-09-09T03:56:12.000Z"
   },
   {
    "nombre": "KGOSNI 422-EL DESPERTAR DE CHARLY KIRK.pdf",
    "tamano": 2828654,
    "id_drive": "1fA4-2eXGzLuq_2j5avkPTfNkBOwi_eWw",
+   "sha256": "8df36e58af5d794f",
    "modificado": "2025-09-24T00:44:07.000Z"
   },
   {
    "nombre": "KGOSNI 423 -AUTOGOBIERNO.pdf",
    "tamano": 2091452,
    "id_drive": "1XemsnuAo_dRnaFowtGfvbpN0CEdzlKVx",
+   "sha256": "4ac38c1187d9f4a3",
    "modificado": "2025-10-10T16:18:36.028Z"
   },
   {
    "nombre": "KGOSNI 424-CORRUPCIÓN DESBORDADA.pdf",
    "tamano": 1843227,
    "id_drive": "1s-dB9DVLoY4t821XPaOSGI68riZshWv1",
+   "sha256": "2af66d61f5702073",
    "modificado": "2025-10-23T19:34:13.188Z"
   },
   {
    "nombre": "KGOSNI 425-FUISTE TÚ, CLAUDIA.pdf",
    "tamano": 1689966,
    "id_drive": "1SbYiogXkI_tQYjQP2Lw59qe42-Iquucd",
+   "sha256": "8d8d6ad0b0bc1540",
    "modificado": "2025-11-09T04:06:39.444Z"
   },
   {
    "nombre": "KGOSNI 426-EL TABÚ DE LA VIOLENCIA.pdf",
    "tamano": 2003724,
    "id_drive": "1krqrTSCYMbCGaRFgDABYHZ7R0MWEgfZ4",
+   "sha256": "20c83fc43d399bb0",
    "modificado": "2025-11-24T05:42:15.000Z"
   },
   {
    "nombre": "KGOSNI 427-LA ILUSIÓN DEL SALARIO.pdf",
    "tamano": 2256954,
    "id_drive": "1dc2SLaX3jIKfS1JMBpIFaFl5oqPWXPtO",
+   "sha256": "31e110709ad03470",
    "modificado": "2025-12-10T02:20:27.993Z"
-  },
-  {
-   "nombre": "KGOSNI 428-TERRORISMO DE ESTADO.pdf",
-   "tamano": 2592573,
-   "id_drive": "1f1dadYO3DJTbSVhqfBsArfZLeF8ki6uD",
-   "modificado": "2025-12-24T01:13:55.000Z"
   },
   {
    "nombre": "KGOSNI 428-Terrorismo de Estado-1.pdf",
    "tamano": 2592665,
    "id_drive": "10cC2XAYMK_z9-xQjNQJ10zmiaF39A9u0",
+   "sha256": "4c8763aca00dd18b",
    "modificado": "2025-12-24T19:10:40.000Z"
   },
   {
    "nombre": "KGOSNI 429-TRASCENDER LA REPÚBLICA.pdf",
    "tamano": 1506477,
    "id_drive": "17p_V5pK-pnpUR3rdl4o-jR2BmFfQzB-v",
+   "sha256": "693ab729d4aa02a4",
    "modificado": "2026-01-08T22:18:17.031Z"
   },
   {
    "nombre": "KGOSNI 430-TRUMP VS AMLO-1.pdf",
    "tamano": 2293970,
    "id_drive": "1kACzRvguMgNC3gLoo4eDW6nn-39Lswr-",
+   "sha256": "54768e2a53d95c80",
    "modificado": "2026-01-25T04:22:20.332Z"
-  },
-  {
-   "nombre": "KGOSNI 430-TRUMP VS AMLO.pdf",
-   "tamano": 2293900,
-   "id_drive": "18qqK37PgF8n1FfRIZt5Aubk9C20mXrsD",
-   "modificado": "2026-01-24T16:18:12.120Z"
   },
   {
    "nombre": "KGOSNI 431-LA MARAVILLA DEL SARAMPIÓN.pdf",
    "tamano": 5693216,
    "id_drive": "19rKg_3rrOxClCY8vmVd5Ea9BhWvA6ezv",
+   "sha256": "d7f34b11e7bb6de5",
    "modificado": "2026-02-10T15:33:55.065Z"
   },
   {
    "nombre": "KGOSNI 432-EL MENCHO.pdf",
    "tamano": 2036538,
    "id_drive": "14Re42avYYNyrUe8nGcXzzmY034p3bueJ",
+   "sha256": "c4da0a3d4a6e8907",
    "modificado": "2026-02-27T04:57:09.120Z"
   },
   {
    "nombre": "KGOSNI 433-TODOS ENCIMA DE LA LEY.pdf",
    "tamano": 1998287,
    "id_drive": "1jjszBmDmI0budofKWDVspp-UImqvgSQM",
+   "sha256": "ab1606b829861632",
    "modificado": "2026-03-10T20:29:13.000Z"
   },
   {
    "nombre": "KGOSNI 434-URGE OTRO PARADIGMA.pdf",
    "tamano": 2448513,
    "id_drive": "1zcCNhY1eed17hWXD1jd82LCkygkIhxyD",
+   "sha256": "bce88cedc4a02f34",
    "modificado": "2026-03-24T02:20:51.000Z"
   },
   {
    "nombre": "KGOSNI 435-HARAGANES.pdf",
    "tamano": 2572491,
    "id_drive": "1Ky4E37t78h-eWw2uKrY5v6v2Ora6jvyb",
+   "sha256": "dad8510ee2d2de34",
    "modificado": "2026-04-09T20:54:16.000Z"
   },
   {
    "nombre": "KGOSNI 436-TIEMPO DE MUJERES.pdf",
    "tamano": 2382877,
    "id_drive": "1a3_m9DUe77CtINoOKRC31gYn4taVq-85",
+   "sha256": "c05e7e5fd3e11dd0",
    "modificado": "2026-04-24T04:35:03.423Z"
   },
   {
    "nombre": "KGOSNI 437-JUSTICIA MARCA BIENESTAR.pdf",
    "tamano": 2017204,
    "id_drive": "1BUz6WvJB3-Wwi9rgnfWMhDiIYLuHRD12",
+   "sha256": "48afb5202daf1679",
    "modificado": "2026-05-09T18:19:55.503Z"
   },
   {
    "nombre": "KGOSNI 438-QUE SE LA LLEVEN.pdf",
    "tamano": 2356732,
    "id_drive": "10sMv__frWA-g7GmKZRLEnvO1VlgD7DF-",
+   "sha256": "736ae94bb3533f3e",
    "modificado": "2026-05-24T04:56:24.000Z"
   },
   {
    "nombre": "KGOSNI 439-MAGNIFICA HUMANITAS.pdf",
    "tamano": 1816348,
    "id_drive": "1UALhSKdBTGCHt1Op32v_IxjVRD48JbOX",
+   "sha256": "0ac082443d27a1ea",
    "modificado": "2026-06-08T12:53:38.125Z"
   },
   {
    "nombre": "KGOSNI 440-LECCIONES DEL MUNDIAL.pdf",
    "tamano": 1611640,
    "id_drive": "1hvEoXHm3OZW623d9WG7X3P2NgkZH-PO0",
+   "sha256": "77b53e410e5e16f9",
    "modificado": "2026-06-23T15:26:55.748Z"
   },
   {
    "nombre": "KGOSNI 441-Banxico crea.pdf",
    "tamano": 1520522,
    "id_drive": "1Ytb8IYqOqWboMdY6s3o4kgJbL7otD48k",
+   "sha256": "ed6bd39a37e09fe7",
    "modificado": "2026-07-08T15:05:08.230Z"
-  },
-  {
-   "nombre": "KGOSNI 441-Banxico.pdf",
-   "tamano": 1520056,
-   "id_drive": "15VPlAMLTD6rHN-xU3gNkIYxmD8GV8_ZG",
-   "modificado": "2026-07-08T14:00:23.143Z"
   },
   {
    "nombre": "KGOSNI 442-10a feria del tumin-.pdf",
    "tamano": 1825337,
    "id_drive": "1oD75EwueVqW4xkLckQYvwWWsp-NU7xLy",
+   "sha256": "f9e4b9fb05c80b46",
    "modificado": "2026-07-25T00:35:19.976Z"
   },
   {
    "nombre": "KGOSNI 443-NARCOGOBIERNO-.pdf",
    "tamano": 1881130,
    "id_drive": "1W8l67-GT6jIo0HKGpyP57ezGvGXG03Jc",
+   "sha256": "28093981b6187470",
    "modificado": "2026-08-07T13:58:03.877Z"
   },
   {
    "nombre": "KGOSNI 444-NARCO MORENA.pdf",
    "tamano": 1783329,
    "id_drive": "1P2dwOmlX4xsv2MBXI5v4DY9-F2bCKl4v",
+   "sha256": "e164e47b25a0ffdb",
    "modificado": "2026-08-24T14:42:14.066Z"
   },
   {
    "nombre": "KGOSNI 445-NOS VEMOS EN LAS URNAS.pdf",
    "tamano": 2045073,
    "id_drive": "1TbQOd-vewMn0-oiiwrijUfUfSvzOJJ3E",
+   "sha256": "6fe224c08107def9",
    "modificado": "2026-09-07T22:24:09.753Z"
   },
   {
    "nombre": "KGOSNI 446-FOBAPROA.pdf",
    "tamano": 1883185,
    "id_drive": "1I-Brn-FQXca7Cg2DufdQVrjogx3gPV4x",
+   "sha256": "9ae3d12e495e400d",
    "modificado": "2026-09-24T00:43:44.000Z"
   },
   {
    "nombre": "KGOSNI 447-LEY ANTMEMES.pdf",
    "tamano": 1901304,
    "id_drive": "1qQLEsRaRIiUBKjScFX0L2jg9_4DvWybb",
+   "sha256": "259fae5ac114ecab",
    "modificado": "2026-10-08T16:27:37.000Z"
   },
   {
    "nombre": "KGOSNI 448-MEJOR QUE DINAMARCA.pdf",
    "tamano": 1806731,
    "id_drive": "1W2Ttni_xEFn9-fImk4jGgh66jmeA7qRY",
+   "sha256": "9e9b3bad8af5257b",
    "modificado": "2026-10-24T00:38:12.817Z"
   },
   {
    "nombre": "KGOSNI 449-AUDIO DE ANÁLISIS.mp3",
    "tamano": 13004886,
    "id_drive": "1pKrwXa_w0AvJTEMINZWgg5v2ASU4-wX_",
+   "sha256": "89c7df17e07cb8ec",
    "modificado": "2026-11-11T20:48:04.696Z"
-  },
-  {
-   "nombre": "KGOSNI 449-INJERENCIA ISRAELÍ (enviado por Juan 2026-12-08).pdf",
-   "tamano": 1660965,
-   "id_drive": null,
-   "modificado": "2026-12-08",
-   "nota": "fuera de la lista de Drive (llegó por Juan o de la carpeta perdida)"
   },
   {
    "nombre": "KGOSNI 449-INJERENCIA ISRAELÍ.pdf",
    "tamano": 1748759,
    "id_drive": "16dYvVq7RLM5WdDpP4vAt1y9rvqW0bVXh",
+   "sha256": "9c4dd58e9a5d08cb",
    "modificado": "2026-11-11T17:37:02.212Z"
+  },
+  {
+   "nombre": "KGOSNI 451-BUSCADORAS.pdf",
+   "tamano": 3165754,
+   "id_drive": null,
+   "sha256": "002c34c623c087bd",
+   "modificado": "2026-12-08"
   },
   {
    "nombre": "KGOSNI 70.pdf",
    "tamano": 1197232,
    "id_drive": "13Fo6CgTa7UwFpplAAqN4-h9fbSEYPkqL",
+   "sha256": "af8209f80c72f337",
    "modificado": "2014-12-03T03:46:56.000Z"
   },
   {
    "nombre": "KGOSNI 73-YA CIRCULA EL TÚMIN DE A PESO.pdf",
    "tamano": 835570,
    "id_drive": "1s3dXIQBVkQA8FfJ9HIgBx8AmQoATPQ9s",
+   "sha256": "fcb90e4a06a86b78",
    "modificado": "2014-12-03T03:47:30.000Z"
   },
   {
    "nombre": "KGOSNI 78-PARTIDOS CAUSAN MÁS DIVISIONES.pdf",
    "tamano": 805360,
    "id_drive": "1nD93jvbH0PYa0SVC7g1zTY1s2sRuH8jn",
+   "sha256": "d63181724f50bb7d",
    "modificado": "2014-12-03T03:48:50.000Z"
   },
   {
    "nombre": "KGOSNI 79-BANCO DE MÉXICO SEÑALA AL TÚMIN.pdf",
    "tamano": 925357,
    "id_drive": "1FLAIzUH4-F80fkxJZVapgMNS56aEfjn6",
+   "sha256": "2baced4b2cb7b728",
    "modificado": "2014-12-03T03:49:02.000Z"
   },
   {
    "nombre": "KGOSNI 80-YA PREPARAN EL TAAKIN.pdf",
    "tamano": 946358,
    "id_drive": "11tmEZLurtE26CeJK_gDtd_7j28KPnylc",
+   "sha256": "1c01e60e7b1af94c",
    "modificado": "2014-12-03T03:49:14.000Z"
   },
   {
    "nombre": "KGOSNI 81-RUMBO A SAN JUAN COPALA.pdf",
    "tamano": 845653,
    "id_drive": "1HRuf7OGM0Of9cKadfWt0X_KtQB_9jgdv",
+   "sha256": "65889b5eacfc5d54",
    "modificado": "2014-12-03T03:49:26.000Z"
   },
   {
    "nombre": "KGOSNI 82-OTRO MUNICIPIO AUTÓNOMO.pdf",
    "tamano": 1128363,
    "id_drive": "1bQEEk0NcdKe9Iu_lsHQUKJQA1cqydCek",
+   "sha256": "55ebe4c448157251",
    "modificado": "2014-12-03T03:49:40.000Z"
   },
   {
    "nombre": "KGOSNI 83-BASE MILITAR DE EU.pdf",
    "tamano": 1164904,
    "id_drive": "15xp-riFjF4ZarcyAQtuU9mMDVx0lne8O",
+   "sha256": "309582ad254e803c",
    "modificado": "2014-12-03T03:49:54.000Z"
   },
   {
    "nombre": "KGOSNI 84-IMPUNIDAD Y DESAFUERO.pdf",
    "tamano": 1377867,
    "id_drive": "1uMBBdteJHAi9ULoyew4wBe_6LpdAOv_J",
+   "sha256": "51179802ef13d702",
    "modificado": "2014-12-03T03:50:12.000Z"
   },
   {
    "nombre": "KGOSNI 85-ABRACITOS Y BESOS.pdf",
    "tamano": 1003599,
    "id_drive": "1R2i3af8KaFkpKL3V9y3yZo6k6kY2c_hx",
+   "sha256": "7248b190405fbb3d",
    "modificado": "2014-12-03T03:50:24.000Z"
   },
   {
    "nombre": "KGOSNI 86-MÁS MEZQUITES, MENOS PESOS.pdf",
    "tamano": 1193030,
    "id_drive": "1VsR7DWGMIg_f8Xm-BTJtqLeJHffXJhpt",
+   "sha256": "fbc5b9d54417a84c",
    "modificado": "2014-12-03T03:50:38.000Z"
   },
   {
    "nombre": "KGOSNI 87-NO HAY CULPABLES.pdf",
    "tamano": 1218113,
    "id_drive": "1NtNodUeZUhmJ6mGYODBb2kiK2bQ-xCyv",
+   "sha256": "046aa70d49ae6dae",
    "modificado": "2014-12-03T03:50:52.000Z"
   },
   {
    "nombre": "KGOSNI 88-FDOMEZ DENUNCIA AL EJÉRCITO.pdf",
    "tamano": 1446422,
    "id_drive": "1vhI19UI8FyCaLKFfZUIp7ndTCwz-hF4i",
+   "sha256": "755b9791d20a482b",
    "modificado": "2014-12-03T03:51:10.000Z"
   },
   {
    "nombre": "KGOSNI 89-SIN MAÍZ NO HAY PAÍS.pdf",
    "tamano": 913011,
    "id_drive": "14BPJgqgXNt34xcS0yH10ivJKDmaQ_0VD",
+   "sha256": "311d6723c4b32173",
    "modificado": "2014-12-03T03:51:20.000Z"
   },
   {
    "nombre": "KGOSNI 90-MÁS REPRESIÓN A OSTULAOSTULA.pdf",
    "tamano": 1104637,
    "id_drive": "1Q8_a9DWPAoMD76ww95NvkRUJvl-SEZj1",
+   "sha256": "adf38c5b34c7c486",
    "modificado": "2014-12-03T03:51:34.000Z"
   },
   {
    "nombre": "KGOSNI 92-DESALOJAN A INDIGNADOS EN EU.pdf",
    "tamano": 831239,
    "id_drive": "1DWmIA-t5yzUwNTUdLZKDuwQR6CRYxFMx",
+   "sha256": "188aa6e7a1b93d30",
    "modificado": "2014-12-03T03:51:56.000Z"
   },
   {
    "nombre": "KGOSNI 95-TOMÁS CRISTÓBAL.pdf",
    "tamano": 1128815,
    "id_drive": "1rZU52oJYW2hZjl7f4SATS8gVVMV4LgM6",
+   "sha256": "852ff4eb7c351099",
    "modificado": "2014-12-03T03:52:58.000Z"
   },
   {
    "nombre": "KGOSNI 96-TUMIN RECIBE AL TLALOC.pdf",
    "tamano": 1236260,
    "id_drive": "1MSLRNegTcbC7I_AzrM50XxzNRJ8JPfxm",
+   "sha256": "1bd5f7a3602edcb3",
    "modificado": "2014-12-03T03:53:16.000Z"
   },
   {
    "nombre": "KGOSNI 97-DANIEL SANCHEZ, INOCENTE.pdf",
    "tamano": 1170065,
    "id_drive": "1Bp3rIzBcJtbf7lPBgXpBxPxhuqSysD3h",
+   "sha256": "52e95ce3f97d8749",
    "modificado": "2014-12-03T03:53:32.000Z"
   },
   {
    "nombre": "KGOSNI 98-SUPERMÁXIMA SEGURIDAD.pdf",
    "tamano": 940703,
    "id_drive": "1whMAQzNU3xNL10CQL83YmtVtLeDs0YZT",
+   "sha256": "3f6dd35914ebfdf8",
    "modificado": "2014-12-03T03:53:42.000Z"
   },
   {
    "nombre": "KGOSNI 99-2A EMISIÓN TÚMIN.pdf",
    "tamano": 1210450,
    "id_drive": "1FcOXpLpXP78A-f_JKdI1NrA7qICiy-yT",
+   "sha256": "830c99cfc5b3748a",
    "modificado": "2014-12-03T03:53:58.000Z"
   },
   {
    "nombre": "Kgosni 65.pdf",
    "tamano": 675361,
    "id_drive": "1ZG7KO1J5fqnMj53cbJV8POkOXnFn_DwA",
+   "sha256": "862f5805d552c8fc",
    "modificado": "2014-12-03T03:45:52.000Z"
   },
   {
    "nombre": "Kgosni 66-TOMAN CARRETERA FEDERAL.pdf",
    "tamano": 271022,
    "id_drive": "1jEyzG9PeiPTKvo-hL6BOjU0tG2EyYNf5",
+   "sha256": "d6a832e0016af331",
    "modificado": "2014-12-03T03:45:56.000Z"
   },
   {
    "nombre": "Kgosni 67.pdf",
    "tamano": 945158,
    "id_drive": "1WZz730f1_FPqLyXansEiYDN7mfpuzGsD",
+   "sha256": "b6313ed7f8d68296",
    "modificado": "2014-12-03T03:46:10.000Z"
   },
   {
    "nombre": "Kgosni 68.pdf",
    "tamano": 1306729,
    "id_drive": "1vb2dXEkI2glDn8J4gmNrxOi4OQmV2x9U",
+   "sha256": "1b967b37f917c2f9",
    "modificado": "2014-12-03T03:46:26.000Z"
   },
   {
    "nombre": "Kgosni 69.pdf",
    "tamano": 1079817,
    "id_drive": "16z5WwDPl1B9oPvR7zpgMrOG0QdCVaJsD",
+   "sha256": "cdddb9ff422e48e8",
    "modificado": "2014-12-03T03:46:40.000Z"
   },
   {
    "nombre": "Kgosni 71.pdf",
    "tamano": 977046,
    "id_drive": "1nTJLi62xy7rx2SMprXIcnu1wWx4vbm-g",
+   "sha256": "734f71de6e94ff11",
    "modificado": "2014-12-03T03:47:08.000Z"
   },
   {
    "nombre": "Kgosni 72-ESPINAL DEFIENDE SU TÚMIN.pdf",
    "tamano": 900374,
    "id_drive": "1mekXiO271DsDEnowcaxEH1znlom0i9-6",
+   "sha256": "8e1e2fefa6ac8062",
    "modificado": "2014-12-03T03:47:18.000Z"
   },
   {
    "nombre": "Kgosni 74-PARO ESTUDIANTIL EN LA UVI.pdf",
    "tamano": 1074170,
    "id_drive": "1XMKpr6E4_fXbg3466ClkElFantpl7pvf",
+   "sha256": "bc10b4425dc9221f",
    "modificado": "2014-12-03T03:47:44.000Z"
   },
   {
    "nombre": "Kgosni 75-CRECE REPRESIÓN A ZAPATISTAS.pdf",
    "tamano": 1664612,
    "id_drive": "1l3GcUns6PQ-t_h4lnrchYmSx_nn5l6mA",
+   "sha256": "ca0ec48633b1a29c",
    "modificado": "2014-12-03T03:48:12.000Z"
   },
   {
    "nombre": "Kgosni 76-QUÉ HACEMOS CON LA JUSTICIA.pdf",
    "tamano": 1065011,
    "id_drive": "1MWApydOxjBLU7nbjxYLVgOnql6yQsNCm",
+   "sha256": "0b38e6c3f0b3bbd7",
    "modificado": "2014-12-03T03:48:24.000Z"
   },
   {
    "nombre": "Kgosni 77-ENTRAMOS A UNA DICTADURA.pdf",
    "tamano": 1289638,
    "id_drive": "10UY3dX0Dl68OlsNUK2kmpaQt69N-5aAI",
+   "sha256": "460a26c2b6414aff",
    "modificado": "2014-12-03T03:48:40.000Z"
   },
   {
    "nombre": "Kgosni 91-UN ROBO LOS PROYECTOS EOLICOS.pdf",
    "tamano": 1008117,
    "id_drive": "1AtjE5CBT7tXrqZpgvof51RZQnWxsyRJi",
+   "sha256": "7159b5a5230b33c1",
    "modificado": "2014-12-03T03:51:46.000Z"
   },
   {
    "nombre": "Kgosni 93-DANIEL OTRO PRESUNTO CULPABLE.pdf",
    "tamano": 887227,
    "id_drive": "1xqRpsDzXcWzrDESWeBQxaQa4N0fDkzFw",
+   "sha256": "3d49d7989d3eaae0",
    "modificado": "2014-12-03T03:52:08.000Z"
   },
   {
    "nombre": "Kgosni 94-PREMIAN A RADIO LA COOPERACHA.pdf",
    "tamano": 1654958,
    "id_drive": "1CCbTTDDt9b-WrCnESLSvidEeohUfUBqx",
+   "sha256": "2d7bd91c6bd03950",
    "modificado": "2014-12-03T03:52:30.000Z"
+  }
+ ],
+ "variantes": [
+  {
+   "nombre": "KGOSNI 240-PAÍSES DE MIERDA.pdf",
+   "tamano": 2173316,
+   "id_drive": "1_3CAQ2pLpPQ4nRH8d-nej3vFGbPWCqMY",
+   "sha256": "0eb30aafca306098",
+   "modificado": "2018-01-30T17:19:34.000Z",
+   "nota": "variante no usada; se conserva por si acaso"
+  },
+  {
+   "nombre": "KGOSNI 250-EDUCACIÓN ZOMBI--.pdf",
+   "tamano": 1454780,
+   "id_drive": "1ybiJQI1QZIEokxbdOjoiyl4BOySXWtOY",
+   "sha256": "c8013551b981a140",
+   "modificado": "2018-07-01T02:50:53.000Z",
+   "nota": "variante no usada; se conserva por si acaso"
+  },
+  {
+   "nombre": "KGOSNI 251-MÁS REFRESCOS,MENOS CEREBRO.pdf",
+   "tamano": 1279887,
+   "id_drive": "1JhRGB_NWrzbUUDRoSU1v2tHKlbwg_7-W",
+   "sha256": "9896076a7621d974",
+   "modificado": "2018-07-16T19:42:53.000Z",
+   "nota": "variante no usada; se conserva por si acaso"
+  },
+  {
+   "nombre": "KGOSNI 253-TUMIN ZAPOTECO.pdf",
+   "tamano": 1748504,
+   "id_drive": "1FNeTxvCMSxKCs0sNuH1U0OF3JLyDCkDZ",
+   "sha256": "8a9d34266fc6c160",
+   "modificado": "2018-08-14T04:00:38.000Z",
+   "nota": "variante no usada; se conserva por si acaso"
+  },
+  {
+   "nombre": "KGOSNI 352-CONVERSATORIOS POR LA PAZ.pdf",
+   "tamano": 2681206,
+   "id_drive": "1xVx7yxVFrPhRxY_Wgr8thoR5nb4mTXKq",
+   "sha256": "077d338c478a0a04",
+   "modificado": "2022-10-13T01:10:53.000Z",
+   "nota": "variante no usada; se conserva por si acaso"
+  },
+  {
+   "nombre": "KGOSNI 360-ANARCHAPULCO.pdf",
+   "tamano": 2730593,
+   "id_drive": "136K8v299bLXFeuobIPuFUzzcFRGFyG2c",
+   "sha256": "8454c669830f80cd",
+   "modificado": "2023-02-14T05:48:27.000Z",
+   "nota": "variante no usada; se conserva por si acaso"
+  },
+  {
+   "nombre": "KGOSNI 391- EL REY DEL FRAUDE.pdf",
+   "tamano": 2544276,
+   "id_drive": "1u1RDC2a_7NTVAvyYvsoTt8Hj-STN8Inv",
+   "sha256": "f0c098bbed7f4739",
+   "modificado": "2024-06-11T18:22:07.000Z",
+   "nota": "variante no usada; se conserva por si acaso"
+  },
+  {
+   "nombre": "KGOSNI 402-PFIZER PAPERS-.pdf",
+   "tamano": 2292902,
+   "id_drive": "1bT8sO_YQ70AfKumYigRv6eh6PjWr5PzA",
+   "sha256": "fa4fccbf0d4a0715",
+   "modificado": "2024-11-25T05:40:18.000Z",
+   "nota": "variante no usada; se conserva por si acaso"
+  },
+  {
+   "nombre": "KGOSNI 409-GUERRA CONTRA LA HUMANIDAD-1.pdf",
+   "tamano": 1676894,
+   "id_drive": "1ayCa63t-6yBOXch-TRNXicUnJ2ZMuvXt",
+   "sha256": "b070233c1763142b",
+   "modificado": "2025-03-10T20:18:12.000Z",
+   "nota": "variante no usada; se conserva por si acaso"
+  },
+  {
+   "nombre": "KGOSNI 428-TERRORISMO DE ESTADO.pdf",
+   "tamano": 2592573,
+   "id_drive": "1f1dadYO3DJTbSVhqfBsArfZLeF8ki6uD",
+   "sha256": "964b6b7935b35002",
+   "modificado": "2025-12-24T01:13:55.000Z",
+   "nota": "variante no usada; se conserva por si acaso"
+  },
+  {
+   "nombre": "KGOSNI 430-TRUMP VS AMLO.pdf",
+   "tamano": 2293900,
+   "id_drive": "18qqK37PgF8n1FfRIZt5Aubk9C20mXrsD",
+   "sha256": "97cb52b087a05a88",
+   "modificado": "2026-01-24T16:18:12.120Z",
+   "nota": "variante no usada; se conserva por si acaso"
+  },
+  {
+   "nombre": "KGOSNI 441-Banxico.pdf",
+   "tamano": 1520056,
+   "id_drive": "15VPlAMLTD6rHN-xU3gNkIYxmD8GV8_ZG",
+   "sha256": "fe9cb329ffb96454",
+   "modificado": "2026-07-08T14:00:23.143Z",
+   "nota": "variante no usada; se conserva por si acaso"
+  },
+  {
+   "nombre": "KGOSNI 449-INJERENCIA ISRAELÍ-1.pdf",
+   "tamano": 1660965,
+   "id_drive": null,
+   "sha256": "07e240fd4ac4a592",
+   "modificado": "2026-12-08",
+   "nota": "variante no usada; se conserva por si acaso"
+  },
+  {
+   "nombre": "KGOSNI 449-INJERENCIA ISRAELÍ (enviado por Juan 2026-12-08).pdf",
+   "tamano": 1660965,
+   "id_drive": null,
+   "sha256": "07e240fd4ac4a592",
+   "modificado": "2026-12-08",
+   "nota": "variante no usada; se conserva por si acaso"
   }
  ]
 }
