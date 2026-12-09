@@ -1,22 +1,18 @@
 {
- "generado": "2026-12-08 22:50",
- "fuente": "Google Drive, carpeta pública «08) KGOSNI» id 1s6-VwC7Jcv8ryqtfOzu4zyd4rDLpxYeD",
- "total_archivos": 398,
- "total_bytes": 742956141,
+ "generado": "2026-12-08 23:00",
+ "fuente": "carpeta pública de Drive «08) KGOSNI» id 1s6-VwC7Jcv8ryqtfOzu4zyd4rDLpxYeD + archivos enviados por Juan Castro",
+ "total_archivos": 399,
+ "total_bytes": 745918091,
  "ediciones": {
   "minimo": 65,
-  "maximo": 449,
-  "faltan_dentro_del_rango": [
-   303,
-   400
-  ]
+  "maximo": 449
  },
- "faltan_por_la_carpeta_perdida": [
-  303,
-  400,
-  450,
-  451
+ "faltan": [
+  "303",
+  "450",
+  "451"
  ],
+ "nota_449": "del 449 hay dos versiones: la de Drive (1,748,759 B) y la que mandó Juan (1,660,965 B); se conservan las dos",
  "archivos": [
   {
    "nombre": "Favoritos - Acceso directo.lnk",
@@ -1861,6 +1857,13 @@
    "modificado": "2024-10-07T01:57:28.000Z"
   },
   {
+   "nombre": "KGOSNI 400-HERENCIA MALDITA.pdf",
+   "tamano": 2961950,
+   "id_drive": null,
+   "modificado": "2026-12-08",
+   "nota": "fuera de la lista de Drive (llegó por Juan o de la carpeta perdida)"
+  },
+  {
    "nombre": "KGOSNI 401 - MÉXICO ACORRALADO.pdf",
    "tamano": 2522263,
    "id_drive": "1tfcLn80DzZECXEBLoYBF7iBjH9AMW61e",
@@ -2185,6 +2188,13 @@
    "modificado": "2026-11-11T20:48:04.696Z"
   },
   {
+   "nombre": "KGOSNI 449-INJERENCIA ISRAELÍ (enviado por Juan 2026-12-08).pdf",
+   "tamano": 1660965,
+   "id_drive": null,
+   "modificado": "2026-12-08",
+   "nota": "fuera de la lista de Drive (llegó por Juan o de la carpeta perdida)"
+  },
+  {
    "nombre": "KGOSNI 449-INJERENCIA ISRAELÍ.pdf",
    "tamano": 1748759,
    "id_drive": "16dYvVq7RLM5WdDpP4vAt1y9rvqW0bVXh",
@@ -2399,14 +2409,6 @@
    "tamano": 1654958,
    "id_drive": "1CCbTTDDt9b-WrCnESLSvidEeohUfUBqx",
    "modificado": "2014-12-03T03:52:30.000Z"
-  },
-  {
-   "nombre": "KGOSNI 449-INJERENCIA ISRAELÍ (enviado por Juan 2026-12-08).pdf",
-   "tamano": 1660965,
-   "id_drive": null,
-   "modificado": "2026-12-08",
-   "nota": "PDF enviado por Juan Castro el 2026-12-08; en Drive hay otra versión del 449 (1,748,759 bytes), se conservan las dos"
   }
- ],
- "nota_449": "El 449 «Injerencia israelí» sí está en la carpeta pública de Drive; falta confirmar cuál de las dos versiones es la buena"
+ ]
 }
