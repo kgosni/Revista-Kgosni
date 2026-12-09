@@ -1,15 +1,13 @@
 {
- "generado": "2026-12-09 01:28",
+ "generado": "2026-12-09 10:09",
  "fuente": "carpeta pública de Drive «08) KGOSNI» (id 1s6-VwC7Jcv8ryqtfOzu4zyd4rDLpxYeD) + PDFs enviados por Juan Castro",
  "regla_variantes": "un solo PDF por número (el de mayor tamaño), decisión de Tlapianitzin del 2026-12-09; incluye el 240 (2,173,316 B en lugar del «corregido p. 5» de 1,731,566 B). Nada se borra: las demás versiones quedan en variantes/.",
- "total_archivos": 387,
- "total_bytes": 725470652,
+ "total_archivos": 388,
+ "total_bytes": 727176883,
  "ediciones": {
   "minimo": 65,
   "maximo": 451,
-  "faltan": [
-   303
-  ]
+  "faltan": []
  },
  "nota_numeros_tempranos": "no existe nada anterior al 65: ni en la carpeta que sobrevivió ni en las copias de la lista de la carpeta perdida",
  "numeros": [
@@ -998,7 +996,6 @@
    "tamano": 2173316,
    "sha256": "0eb30aafca306098",
    "modificado": "2026-12-09",
-   "nota": "versión elegida el 2026-12-09 por peso; la «corregido p. 5» está en variantes/",
    "id_drive": null
   },
   {
@@ -1434,6 +1431,13 @@
    "sha256": "476f3c80eb6b5d90",
    "modificado": "2026-12-09",
    "id_drive": "1FHHQ-4dH3txfFGo8_OGh2UVdd_txcCc6"
+  },
+  {
+   "nombre": "KGOSNI 303-VIRUS DEL FASCISMO.pdf",
+   "tamano": 1706231,
+   "sha256": "afc26da8738e2237",
+   "modificado": "2026-12-09",
+   "id_drive": "1VtihbBDLTsUWQlGb2kuWMRpT9WNiwjTo"
   },
   {
    "nombre": "KGOSNI 304-CAMINO ROJO.pdf",
@@ -2837,5 +2841,6 @@
    "modificado": "2026-12-09",
    "nota": "variante conservada, no publicada"
   }
- ]
+ ],
+ "nota_completa": "colección completa del 65 al 451, sin huecos (el 303 llegó el 2026-12-09 por un enlace de SharePoint de Juan Castro)"
 }
