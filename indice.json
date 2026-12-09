@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-09 01:26",
+ "generado": "2026-12-09 01:28",
  "fuente": "carpeta pública de Drive «08) KGOSNI» (id 1s6-VwC7Jcv8ryqtfOzu4zyd4rDLpxYeD) + PDFs enviados por Juan Castro",
- "regla_variantes": "un solo PDF por número (el de mayor tamaño), decidido por Tlapianitzin el 2026-12-09: incluye el 240, donde se prefiere el de 2,173,316 B sobre el «corregido p. 5» de 1,731,566 B. Las demás versiones quedan en variantes/, nada se borra.",
+ "regla_variantes": "un solo PDF por número (el de mayor tamaño), decisión de Tlapianitzin del 2026-12-09; incluye el 240 (2,173,316 B en lugar del «corregido p. 5» de 1,731,566 B). Nada se borra: las demás versiones quedan en variantes/.",
  "total_archivos": 387,
  "total_bytes": 725470652,
  "ediciones": {
@@ -994,11 +994,12 @@
    "id_drive": "1h_Rr1EMRj7UdvliUhZYePOW7dNLYtPhS"
   },
   {
-   "nombre": "KGOSNI 240-PAÍSES DE MIERDA-corregido p. 5.pdf",
+   "nombre": "KGOSNI 240-PAÍSES DE MIERDA.pdf",
    "tamano": 2173316,
    "sha256": "0eb30aafca306098",
    "modificado": "2026-12-09",
-   "id_drive": "1IOgrkE56-_NMgca5ZfF0p_0gixASSqY_"
+   "nota": "versión elegida el 2026-12-09 por peso; la «corregido p. 5» está en variantes/",
+   "id_drive": null
   },
   {
    "nombre": "KGOSNI 241-SE ACCIDENTA MARICHUY.pdf",
