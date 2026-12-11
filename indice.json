@@ -1,14 +1,10 @@
 {
- "generado": "2026-12-09 10:09",
+ "generado": "2026-12-10 20:59",
  "fuente": "carpeta pública de Drive «08) KGOSNI» (id 1s6-VwC7Jcv8ryqtfOzu4zyd4rDLpxYeD) + PDFs enviados por Juan Castro",
  "regla_variantes": "un solo PDF por número (el de mayor tamaño), decisión de Tlapianitzin del 2026-12-09; incluye el 240 (2,173,316 B en lugar del «corregido p. 5» de 1,731,566 B). Nada se borra: las demás versiones quedan en variantes/.",
- "total_archivos": 388,
- "total_bytes": 727176883,
- "ediciones": {
-  "minimo": 65,
-  "maximo": 451,
-  "faltan": []
- },
+ "total_archivos": 431,
+ "total_bytes": 795474941,
+ "ediciones": 411,
  "nota_numeros_tempranos": "no existe nada anterior al 65: ni en la carpeta que sobrevivió ni en las copias de la lista de la carpeta perdida",
  "numeros": [
   {
@@ -2726,6 +2722,249 @@
    "sha256": "2d7bd91c6bd03950",
    "modificado": "2026-12-09",
    "id_drive": "1CCbTTDDt9b-WrCnESLSvidEeohUfUBqx"
+  },
+  {
+   "nombre": "EL VOLADOR EDICIÓN ESPECIAL - DENUNCIA DE LA VOZ DEL AMATE.pdf",
+   "tamano": 431085,
+   "sha256": "a15d35e772d9a732c8e5352a5aa023ee09c0a5c3ab7ab428242b7e094e41485c",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 6,
+   "archivo_original_drive": "el volador Edición Especial"
+  },
+  {
+   "nombre": "EL VOLADOR 33 - CALDERÓN ARREMETE CONTRA ZAPATISTAS.pdf",
+   "tamano": 180998,
+   "sha256": "9cfb9637e9f96f736c13def0b8f7a5ffec5968794799e096db8da2907e880dde",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 1,
+   "archivo_original_drive": "el volador 33"
+  },
+  {
+   "nombre": "EL VOLADOR 34 - MINI-HITLER.pdf",
+   "tamano": 513777,
+   "sha256": "2760487914c54ffb5e5267869b8fc45d58fbd7daeef7c0a57bfae19897ba0c71",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 4,
+   "archivo_original_drive": "el volador 34"
+  },
+  {
+   "nombre": "EL VOLADOR 35 - III ENCUENTRO NACIONAL OBRERO.pdf",
+   "tamano": 673722,
+   "sha256": "aca5ae65594ecb90264775221c84a05ced3b2b26f724d4f997a95468c3ce89c5",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 4,
+   "archivo_original_drive": "el volador 35"
+  },
+  {
+   "nombre": "EL VOLADOR 36 - AGRESIONES A KOLEKTIVO LIBERTARIO.pdf",
+   "tamano": 836375,
+   "sha256": "2a86b453eb92270d66e6cde5edd74e276623b16af8c1bfb6a175efa7959e5a25",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 4,
+   "archivo_original_drive": "EL VOLADOR 36"
+  },
+  {
+   "nombre": "EL VOLADOR 37 - SOBREVUELOS EN CHIAPAS APUNTAN A LA GENTE.pdf",
+   "tamano": 552456,
+   "sha256": "bb65d9874622b910d2b8c839dab7a9dff2ae35c7826c31b6bef5f943479b9442",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 4,
+   "archivo_original_drive": "el volador 37"
+  },
+  {
+   "nombre": "EL VOLADOR 38 - DEUDORES CONDENAN INTERÉS SOBRE INTERÉS.pdf",
+   "tamano": 796001,
+   "sha256": "4771e7e6117b94c5ebf8dba4f8cf665718cb457ceaba90fc2c89ec17cfd957d6",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 4,
+   "archivo_original_drive": "El Volador 38"
+  },
+  {
+   "nombre": "EL VOLADOR 39 - ESTARÁ 15 DÍAS EN TERRITORIO ZAPATISTA.pdf",
+   "tamano": 4123975,
+   "sha256": "e501d121492d65dd572f6454b440daaa738a9e1b51482c09156a5343f7e0bb8e",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 4,
+   "archivo_original_drive": "el volador 39"
+  },
+  {
+   "nombre": "EL VOLADOR 42 - REPRIMIR ES UN DELITO.pdf",
+   "tamano": 1665791,
+   "sha256": "500fcc7f83579af284a0a28f97696c8dae94fa0ea71548739238c7e4c0a361bc",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 4,
+   "archivo_original_drive": "el volador 42"
+  },
+  {
+   "nombre": "EL VOLADOR 46 - FORO DE DERECHOS HUMANOS EN PACHUCA.pdf",
+   "tamano": 664935,
+   "sha256": "56361a322aba7cc798d9dbc604cc7cd21307e4c167e9994915a1e44ab38799d6",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 4,
+   "archivo_original_drive": "el volador 46"
+  },
+  {
+   "nombre": "EL VOLADOR 50 - 20 RAZONES PARA NO VOTAR.pdf",
+   "tamano": 919838,
+   "sha256": "c26afe8195599f0014579cc705c24fc59b8e4bcda2ec5adcbdc46cdcd344b3c6",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 4,
+   "archivo_original_drive": "ElVolador50"
+  },
+  {
+   "nombre": "EL VOLADOR 51 - VÁYANSE O LOS SACAMOS.pdf",
+   "tamano": 944008,
+   "sha256": "53ca2c275574c0868792c87f16f28c02ad10c83155e5c602e24782e7db835765",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 4,
+   "archivo_original_drive": "el volador 51_VAYANSE"
+  },
+  {
+   "nombre": "EL VOLADOR 52 - PREPARAN 2° FORO NACIONAL DE LA OTRA CAMPAÑA.pdf",
+   "tamano": 494730,
+   "sha256": "7fecdf55f4a54afbc3dff4cde4886b60dc94f4d2a1a34596233a1c29602dc6f2",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 4,
+   "archivo_original_drive": "el volador 52"
+  },
+  {
+   "nombre": "EL VOLADOR 53 - VÁYANSE O LOS SACAMOS.pdf",
+   "tamano": 846803,
+   "sha256": "443be28e51e6a9a098ecdb09e213022d73f6ec1de2f03bc4d30b517e0b814f76",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 4,
+   "archivo_original_drive": "EL VOLADOR 53-corregido"
+  },
+  {
+   "nombre": "EL VOLADOR 54 - POLICÍA DESALOJA A COLONOS EN TAMPICO.pdf",
+   "tamano": 1309065,
+   "sha256": "a913d1997a22f00819efb94a679c22e3b260fff4b79d64ca2691d2bfb5a49b0f",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 8,
+   "archivo_original_drive": "el volador 54"
+  },
+  {
+   "nombre": "EL VOLADOR 55 - CONVOCATORIA DE LA OTRA CAMPAÑA.pdf",
+   "tamano": 805536,
+   "sha256": "2bb3ac240dcf56f9810f29bae73765b64e3e23a0b6ce30cc144e536230d78275",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 4,
+   "archivo_original_drive": "el volador 55"
+  },
+  {
+   "nombre": "EL VOLADOR 56 - 3ER FORO NACIONAL VÁYANSE O LOS SACAMOS.pdf",
+   "tamano": 1370316,
+   "sha256": "f09f0752747d27a57833174f460533b0b190cf3a011e5196f77da3f1ebd8141e",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 8,
+   "archivo_original_drive": "el volador 56"
+  },
+  {
+   "nombre": "EL VOLADOR 57 - LLEGÓ EL 2010.pdf",
+   "tamano": 1285390,
+   "sha256": "9273153d69873546e28e5691b5cce318c7e7e0441eca18b44de24797a3ca5ab2",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 9,
+   "archivo_original_drive": "el volador 57"
+  },
+  {
+   "nombre": "EL VOLADOR 58 - 2A ASAMBLEA NACIONAL DEL SECTOR.pdf",
+   "tamano": 1853885,
+   "sha256": "db8e71e137e6894e2d82a9d6e08ef83710dcdf3935bb5fdaccc99dea816c60d9",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 12,
+   "archivo_original_drive": "el volador 58"
+  },
+  {
+   "nombre": "EL VOLADOR 59 - DISCUTEN PROPIEDAD DE MEDIOS DE PRODUCCIÓN.pdf",
+   "tamano": 9827576,
+   "sha256": "e4c66f85abe4b82a646ece6e7a0d8af22cf3a8e92a74f218c3a987076cf9faf1",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 12,
+   "archivo_original_drive": "EL VOLADOR 59"
+  },
+  {
+   "nombre": "EL VOLADOR 60 - 2A ASAMBLEA ANTICAPITALISTA EN LA UNAM.pdf",
+   "tamano": 1385387,
+   "sha256": "5216835921bd74431d231678633709e0432a3a844031c221ddd3dc20b9a3421f",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 12,
+   "archivo_original_drive": "el volador 60"
+  },
+  {
+   "nombre": "EL VOLADOR 61 - BALACEAN CARAVANA EN SAN JUAN COPALA.pdf",
+   "tamano": 1447600,
+   "sha256": "1ff68f286beb45fed2b93bc68dcd4a2f58dd999defc6729073ab242d8731caa1",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 12,
+   "archivo_original_drive": "el volador 61"
+  },
+  {
+   "nombre": "EL VOLADOR 62 - LA OTRA CAMPAÑA SE SUMA A LA CARAVANA.pdf",
+   "tamano": 1076652,
+   "sha256": "aeda2230395ee5d76b2cacbf0a047a77b0deafe148b466b42b40be33a34be2c7",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 12,
+   "archivo_original_drive": "el volador 62.pdf"
+  },
+  {
+   "nombre": "EL VOLADOR 63 - LIBERTAD A PRESOS POLÍTICOS DE ATENCO.pdf",
+   "tamano": 1077424,
+   "sha256": "84f7e4f22cf48619127226c7e92c78ac8de4d69ad1d23f8c0994dbb77e986fb9",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 12,
+   "archivo_original_drive": "el volador 63"
+  },
+  {
+   "nombre": "EL VOLADOR 64 - TERCERA ASAMBLEA NACIONAL ANTICAPITALISTA.pdf",
+   "tamano": 1396986,
+   "sha256": "0d7f83ca1a6713fdbe7981703eb59b6c36af6c16a5249609093992b4dcddd9f4",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 12,
+   "archivo_original_drive": "el volador 64.pdf"
+  },
+  {
+   "nombre": "EL VOLADOR 66 - FUERA ULISES DE LA UNAM (EDICIÓN DF).pdf",
+   "tamano": 1124254,
+   "sha256": "82da98548060750c4c7e294af30c3897134088083c0b4096f73e97d014d2f4b4",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 12,
+   "archivo_original_drive": "el volador 66"
+  },
+  {
+   "nombre": "EL VOLADOR 68 - LA OTRA CAMPAÑA BUSCA LA UNIDAD (EDICIÓN DF).pdf",
+   "tamano": 1163094,
+   "sha256": "bc94723e3e1502ece22552c3c2d3578435ef957dc5b891c613d9fd35b3e9ef47",
+   "modificado": "2026-12-10",
+   "etapa": "El Volador",
+   "pagina": 12,
+   "archivo_original_drive": "el volador 68"
   }
  ],
  "variantes": [
@@ -2842,5 +3081,7 @@
    "nota": "variante conservada, no publicada"
   }
  ],
- "nota_completa": "colección completa del 65 al 451, sin huecos (el 303 llegó el 2026-12-09 por un enlace de SharePoint de Juan Castro)"
+ "nota_completa": "colección completa del 65 al 451, sin huecos (el 303 llegó el 2026-12-09 por un enlace de SharePoint de Juan Castro)",
+ "nota_volador": "Etapa «El Volador» (antes del n° 65). Bajados de la carpeta pública de Drive EL VOLADOR (108XRemOoLNzXL2tNHBY1n5LbiOzxswQL) el 2026-12-10. Faltan aún los números 1-32 y 40, 41, 43-45, 47-49: solo existen como .doc.",
+ "rango": "El Volador 33-68 + Kgosni 65-451"
 }
