@@ -2,8 +2,8 @@
  "generado": "2026-12-11",
  "fuente": "carpeta pública de Drive «08) KGOSNI» (id 1s6-VwC7Jcv8ryqtfOzu4zyd4rDLpxYeD) + PDFs enviados por Juan Castro",
  "regla_variantes": "un solo PDF por número (el de mayor tamaño), decisión de Tlapianitzin del 2026-12-09; incluye el 240 (2,173,316 B en lugar del «corregido p. 5» de 1,731,566 B). Nada se borra: las demás versiones quedan en variantes/.",
- "total_archivos": 458,
- "total_bytes": 889453622,
+ "total_archivos": 463,
+ "total_bytes": 911077039,
  "ediciones": 411,
  "nota_numeros_tempranos": "no existe nada anterior al 65: ni en la carpeta que sobrevivió ni en las copias de la lista de la carpeta perdida",
  "numeros": [
@@ -3260,6 +3260,61 @@
    "etapa": "El Volador (Word)",
    "pagina": 24,
    "fecha_numero": "enero 2005",
+   "titular_fuente": "gemma4",
+   "origen": "Word de Juan Castro, hojas sueltas"
+  },
+  {
+   "nombre": "EL VOLADOR 1 - PAPANTLA CONFIRMA SU ELECCIÓN.pdf",
+   "tamano": 14051257,
+   "sha256": "a1bc71a5b93336f14536b142e651a0708626da3844e07f9734cdfa78808080fe",
+   "modificado": "2026-12-11",
+   "etapa": "El Volador (Word)",
+   "pagina": 33,
+   "fecha_numero": " / septiembre del 2000",
+   "titular_fuente": "gemma4",
+   "origen": "Word de Juan Castro, hojas sueltas"
+  },
+  {
+   "nombre": "EL VOLADOR 2 - “ENCUENTRO DE COMUNIDADES” EN LA GUÁSIMA.pdf",
+   "tamano": 391280,
+   "sha256": "cabe006046217bdff1c07c1a977e50ef8ba5c0c57594e250992da1ec53dcf965",
+   "modificado": "2026-12-11",
+   "etapa": "El Volador (Word)",
+   "pagina": 8,
+   "fecha_numero": "",
+   "titular_fuente": "gemma4",
+   "origen": "Word de Juan Castro, hojas sueltas"
+  },
+  {
+   "nombre": "EL VOLADOR 3 - RATIFICACIÓN OFICIAL: EL PRD GANÓ EN PAPANTLA.pdf",
+   "tamano": 1732891,
+   "sha256": "d70c15551edc84f1328bc6a849620be8d0c59a8ef696142bc45b544b7287395b",
+   "modificado": "2026-12-11",
+   "etapa": "El Volador (Word)",
+   "pagina": 15,
+   "fecha_numero": "",
+   "titular_fuente": "gemma4",
+   "origen": "Word de Juan Castro, hojas sueltas"
+  },
+  {
+   "nombre": "EL VOLADOR 8 - QUINTO ENCUENTRO.pdf",
+   "tamano": 3284137,
+   "sha256": "50efaf374b3b59e774f19d3112940e8e7088fe395d9eb07ea98b7bb0675ac751",
+   "modificado": "2026-12-11",
+   "etapa": "El Volador (Word)",
+   "pagina": 16,
+   "fecha_numero": "",
+   "titular_fuente": "gemma4",
+   "origen": "Word de Juan Castro, hojas sueltas"
+  },
+  {
+   "nombre": "EL VOLADOR 9 - COYUTLA PONE EL EJEMPLO.pdf",
+   "tamano": 2163852,
+   "sha256": "2730741138b87e6a69d97529ebc1da2850cdd68877049de2853c1d41f8c72cbc",
+   "modificado": "2026-12-11",
+   "etapa": "El Volador (Word)",
+   "pagina": 17,
+   "fecha_numero": "",
    "titular_fuente": "gemma4",
    "origen": "Word de Juan Castro, hojas sueltas"
   }
